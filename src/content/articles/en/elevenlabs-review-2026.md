@@ -99,3 +99,95 @@ ElevenLabs doesn't only read texts:
 1. **Credits run out fast.** If you make lots of audiobooks or videos, the free plan empties quickly. And the free plan doesn't allow commercial use. To sell or monetize, you have to pay.
 2. **Dubbing isn't always perfect.** Sometimes the translation or the rhythm sounds odd. Always listen to the result before publishing.
 3. **It's not a tool for writing or searching.** It reads your text, but it doesn't invent it. To write, use another tool.
+
+## How Much Does It Cost and Which One Should You Choose?
+
+### The Plans, Explained Simply
+
+ElevenLabs is like a recording booth you rent. The more you pay, the more microphone time you get. That time is counted in "credits."
+
+#### Free: To Try It Out
+
+**What you get:**
+- 10,000 credits a month, about 10 minutes of voice.
+- Text to speech and the voices in the library.
+
+**What holds you back:**
+- You can't use the sounds to make money (no commercial use).
+- Ten minutes go fast.
+
+It's like a free trial at the cinema: you see the movie, but you can't resell it.
+
+#### Starter: $6 a Month
+
+This is the first paid step.
+
+**What you gain:**
+- About 30 minutes of voice a month.
+- The right to use the sounds commercially.
+- Quick cloning of your voice.
+
+**Who is it for?** A small YouTube channel, or someone who makes a few voiceovers a month.
+
+#### Creator: $22 a Month
+
+**What you gain on top:**
+- About 2 hours of voice a month (121,000 credits).
+- Professional cloning of your voice, more faithful.
+
+**Who is it for?** People who publish every week, or who want a copy of their voice that really sounds like them.
+
+#### Pro: $99 a Month
+
+**What you gain on top:**
+- About 10 hours of voice a month (600,000 credits).
+
+**Who is it for?** Daily production, or people who use the tool inside their own app (the API).
+
+#### What About the Bigger Plans?
+
+There's also Scale ($299/month), Business ($990/month), and Enterprise (custom quote). They're made for teams and companies. If you're reading this article, you probably don't need them.
+
+**Tip:** if you pay yearly, you get about two months free.
+
+### Is It Worth Paying?
+
+It depends on what you do with the sound.
+
+**Stay free if:**
+- You just want to test.
+- You don't publish anything to make money.
+
+**Go Starter if:**
+- You publish videos or podcasts once in a while.
+- You need the right to use it commercially.
+
+**Go Creator if:**
+- You publish every week.
+- You want a very faithful copy of your voice.
+
+**Go Pro if:**
+- You produce audio every day.
+- You churn out audiobooks or dubbing.
+
+Our advice: start with [the free ElevenLabs plan](https://try.elevenlabs.io/lipel8wmw33). Listen to the voices. If you want to publish, move to Starter. Don't pay more until credits block you.
+
+### ElevenLabs vs. the Other Tools
+
+Every tool has its own job. ElevenLabs is a voice specialist. AI assistants are generalists.
+
+| Tool | Its superpower | When to pick it |
+|---|---|---|
+| **ElevenLabs** | Voice: reading, copying, dubbing | You want sound that feels real |
+| **[ChatGPT](/neuralscope/en/articles/chatgpt-review-2026/)** | Creating and chatting | You want to invent, write, and talk through ideas |
+| **[Claude](/neuralscope/en/articles/claude-review-2026/)** | Long texts | You want a long, well-written text |
+| **[Gemini](/neuralscope/en/articles/gemini-review-2026/)** | Working with Google apps | You live in Gmail and Google Docs |
+| **[Perplexity](/neuralscope/en/articles/perplexity-review-2026/)** | Searching with sources | You want checkable info |
+
+**In pictures:**
+- ElevenLabs is an actor. It reads and performs your text.
+- Claude and ChatGPT are writers. They invent the text.
+- Perplexity is a detective. It looks for proof.
+- Gemini is an assistant that knows the whole Google house.
+
+These tools are better together. For example: an assistant writes your script, then ElevenLabs reads it out loud. Each does its own job.

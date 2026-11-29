@@ -99,3 +99,95 @@ ElevenLabs ne fait pas que lire des textes :
 1. **Les crédits partent vite.** Si tu fais beaucoup de livres audio ou de vidéos, le forfait gratuit se vide. Et le gratuit ne permet pas d'usage commercial. Pour vendre ou monétiser, il faut payer.
 2. **Le doublage n'est pas toujours parfait.** Parfois, la traduction ou le rythme sonne bizarre. Écoute toujours le résultat avant de publier.
 3. **Ce n'est pas un outil pour écrire ni pour chercher.** Il lit ton texte, mais il ne l'invente pas. Pour écrire, utilise un autre outil.
+
+## Combien ça coûte et que choisir ?
+
+### Les forfaits, expliqués simplement
+
+ElevenLabs, c'est comme une cabine d'enregistrement qu'on loue. Plus tu paies, plus tu as de temps de micro. On compte ce temps en « crédits ».
+
+#### Gratuit : pour essayer
+
+**Ce que tu as :**
+- 10 000 crédits par mois, soit environ 10 minutes de voix.
+- Le texte en voix et les voix de la bibliothèque.
+
+**Ce qui bloque :**
+- Tu ne peux pas utiliser les sons pour gagner de l'argent (pas d'usage commercial).
+- Dix minutes, ça part vite.
+
+C'est comme un essai gratuit au cinéma : tu vois le film, mais tu ne peux pas le revendre.
+
+#### Starter : 6 $ par mois
+
+C'est la première marche payante.
+
+**Ce que tu gagnes :**
+- Environ 30 minutes de voix par mois.
+- Le droit d'utiliser les sons commercialement.
+- La copie rapide de ta voix.
+
+**C'est pour qui ?** Pour une petite chaîne YouTube, ou pour quelqu'un qui fait quelques voix off par mois.
+
+#### Creator : 22 $ par mois
+
+**Ce que tu gagnes en plus :**
+- Environ 2 heures de voix par mois (121 000 crédits).
+- La copie professionnelle de ta voix, plus fidèle.
+
+**C'est pour qui ?** Pour ceux qui publient chaque semaine, ou qui veulent une copie de leur voix qui sonne vraiment comme eux.
+
+#### Pro : 99 $ par mois
+
+**Ce que tu gagnes en plus :**
+- Environ 10 heures de voix par mois (600 000 crédits).
+
+**C'est pour qui ?** Pour la production tous les jours, ou pour les gens qui utilisent l'outil avec leur propre application (l'API).
+
+#### Et les forfaits plus grands ?
+
+Il existe aussi Scale (299 $/mois), Business (990 $/mois) et Enterprise (sur devis). Ils sont faits pour les équipes et les entreprises. Si tu lis cet article, tu n'en as sans doute pas besoin.
+
+**Astuce :** si tu paies à l'année, tu as environ deux mois offerts.
+
+### Est-ce que ça vaut le coup de payer ?
+
+Ça dépend de ce que tu fais avec le son.
+
+**Reste gratuit si :**
+- Tu veux juste tester.
+- Tu ne publies rien pour gagner de l'argent.
+
+**Passe à Starter si :**
+- Tu publies de temps en temps des vidéos ou des podcasts.
+- Tu as besoin du droit d'usage commercial.
+
+**Passe à Creator si :**
+- Tu publies chaque semaine.
+- Tu veux une copie très fidèle de ta voix.
+
+**Passe à Pro si :**
+- Tu produis du son tous les jours.
+- Tu enchaînes les livres audio ou les doublages.
+
+Notre conseil : commence par [le forfait gratuit d'ElevenLabs](https://try.elevenlabs.io/lipel8wmw33). Écoute les voix. Si tu veux publier, passe à Starter. Ne paie pas plus tant que tu n'es pas bloqué par les crédits.
+
+### ElevenLabs face aux autres outils
+
+Chaque outil a son métier. ElevenLabs est un spécialiste de la voix. Les assistants IA sont des généralistes.
+
+| Outil | Son super-pouvoir | Quand le choisir |
+|---|---|---|
+| **ElevenLabs** | La voix : lire, copier, doubler | Tu veux un son qui sonne vrai |
+| **[ChatGPT](/neuralscope/fr/articles/test-chatgpt-2026/)** | Créer et discuter | Tu veux inventer, écrire, parler d'idées |
+| **[Claude](/neuralscope/fr/articles/test-claude-2026/)** | Les longs textes | Tu veux un long texte bien écrit |
+| **[Gemini](/neuralscope/fr/articles/gemini-2026/)** | Le travail avec les applications Google | Tu vis dans Gmail et Google Docs |
+| **[Perplexity](/neuralscope/fr/articles/test-perplexity-2026/)** | Chercher avec des sources | Tu veux une info vérifiable |
+
+**En image :**
+- ElevenLabs est un acteur. Il lit et il joue ton texte.
+- Claude et ChatGPT sont des écrivains. Ils inventent le texte.
+- Perplexity est un détective. Il cherche des preuves.
+- Gemini est un assistant qui connaît toute la maison Google.
+
+Ces outils sont meilleurs ensemble. Par exemple : un assistant écrit ton script, puis ElevenLabs le lit à voix haute. Chacun fait son métier.
