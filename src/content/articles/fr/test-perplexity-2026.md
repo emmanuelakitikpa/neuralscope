@@ -83,3 +83,81 @@ Tu peux aussi ranger tes recherches dans des dossiers (les « Collections », ap
 1. **Écrire de longs textes créatifs.** Une histoire de dix pages ? Il s'essouffle. C'est un sprinteur, pas un marathonien.
 2. **Coder.** Il peut donner un petit coup de main. Mais ce n'est pas son métier. Un vrai assistant de code fera mieux.
 3. **Dessiner des images.** Ce n'est pas un artiste. Pour un dessin de dragon, choisis un autre outil.
+
+## Combien ça coûte et que choisir ?
+
+### Les forfaits, expliqués simplement
+
+Perplexity, c'est comme un parc de jeux. Il y a une entrée gratuite. Et il y a des manèges en plus pour ceux qui paient.
+
+#### Le forfait gratuit (Perplexity Basic)
+
+C'est le forfait pour essayer. Il ne coûte rien.
+
+**Ce que tu as :**
+- Des recherches simples presque sans limite.
+- Les réponses avec les petits numéros et les sources.
+- L'historique de tes recherches.
+
+**Ce qui bloque :**
+- Les recherches « Pro », plus profondes, sont très limitées.
+- C'est Perplexity qui choisit le modèle. Toi, tu ne choisis pas.
+
+C'est comme un jeu où tu as quelques jetons gratuits. Les jetons du manège spécial finissent vite.
+
+#### Perplexity Pro : 20 $ par mois
+
+C'est le forfait pour ceux qui cherchent tous les jours.
+
+**Ce que tu gagnes en plus :**
+- Beaucoup plus de recherches profondes.
+- Plus de « Deep Research », quand il fait un grand dossier pour toi.
+- Tu peux lui donner des fichiers à lire.
+- Tu peux choisir parmi plusieurs modèles d'IA.
+
+**C'est pour qui ?** Pour un étudiant qui prépare un mémoire. Pour un journaliste. Pour toute personne qui passe des heures à chercher. Pour elle, c'est comme avoir un assistant de recherche à la maison.
+
+Tu peux aussi payer à l'année, environ 200 $, au lieu de 20 $ chaque mois.
+
+#### Education Pro : 10 $ par mois (pour les étudiants)
+
+C'est le même genre de forfait que Pro, mais moitié moins cher. Il y a une règle : tu dois prouver que tu es étudiant. C'est comme montrer ta carte d'élève pour avoir le tarif réduit au cinéma.
+
+Si tu es étudiant, regarde celui-là en premier.
+
+### Est-ce que ça vaut le coup de payer ?
+
+Ça dépend de toi.
+
+**Reste gratuit si :**
+- Tu cherches de temps en temps.
+- Tu veux juste une réponse rapide avec ses sources.
+- Tu n'as pas besoin de dossiers longs.
+
+**Passe à Pro si :**
+- Tu cherches tous les jours.
+- Tu fais souvent de grandes recherches, pour un exposé, un mémoire ou ton travail.
+- Tu veux lui donner des fichiers.
+
+**Étudiant ?** Si tu peux prouver que tu l'es, prends Education Pro. Tu paies moitié moins pour les mêmes avantages.
+
+Notre conseil : commence par le gratuit. Si tu te heurtes souvent à la limite, c'est le signe qu'il faut passer à Pro. Ne paie pas avant d'avoir un vrai besoin.
+
+### Perplexity face aux autres
+
+Chaque outil a un métier. Voici le grand tableau.
+
+| Outil | Son super-pouvoir | Quand le choisir |
+|---|---|---|
+| **Perplexity** | Répond avec des sources cliquables | Tu veux une info récente et vérifiable |
+| **ChatGPT** | Créer et discuter | Tu veux inventer, écrire, parler d'idées |
+| **Google** | Une liste de liens, la méthode classique | Tu veux choisir toi-même parmi plein de pages |
+| **Claude** | Les longs textes | Tu veux un long texte bien écrit ou un grand document |
+
+**En image :**
+- Perplexity est un détective. Il trouve et il prouve.
+- ChatGPT est un copain bavard et créatif. Il discute et il invente.
+- Google est une grande bibliothèque. Il te donne les étagères, et tu cherches les livres.
+- Claude est un écrivain patient. Il aime les longs textes.
+
+Ces outils ne se battent pas vraiment. Beaucoup de gens en utilisent deux ou trois, chacun pour son métier. Perplexity pour chercher. Claude ou ChatGPT pour écrire.
