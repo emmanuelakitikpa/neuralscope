@@ -97,7 +97,7 @@ Developed by Anthropic, [Claude](https://claude.ai) has established itself as th
 
 ## 8. ElevenLabs: The Voice of AI
 
-[ElevenLabs](https://elevenlabs.io) is the best speech synthesis tool on the market. You can clone your voice, create voiceovers for YouTube videos, or audiobooks with disconcerting naturalness.
+[ElevenLabs](https://try.elevenlabs.io/lipel8wmw33) is the best speech synthesis tool on the market. You can clone your voice, create voiceovers for YouTube videos, or audiobooks with disconcerting naturalness.
 
 **What we like:** The emotion and intonation of the generated voices are impressive.
 **What could be improved:** The free version is limited in the number of characters.

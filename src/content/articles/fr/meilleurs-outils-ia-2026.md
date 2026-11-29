@@ -113,7 +113,7 @@ Développé par Anthropic, [Claude](https://claude.ai) s'est imposé comme le me
 
 ![Interface de ElevenLabs](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/ElevenLabs_logo.svg/512px-ElevenLabs_logo.svg.png)
 
-[ElevenLabs](https://elevenlabs.io) est le meilleur outil de synthèse vocale du marché. Vous pouvez cloner votre voix, créer des voix off pour des vidéos YouTube ou des livres audio avec un naturel déconcertant.
+[ElevenLabs](https://try.elevenlabs.io/lipel8wmw33) est le meilleur outil de synthèse vocale du marché. Vous pouvez cloner votre voix, créer des voix off pour des vidéos YouTube ou des livres audio avec un naturel déconcertant.
 
 **Ce que l'on aime :** L'émotion et l'intonation des voix générées sont impressionnantes.
 **Ce qu'il faut améliorer :** La version gratuite est limitée en nombre de caractères.
