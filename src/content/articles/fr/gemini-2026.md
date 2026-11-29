@@ -19,8 +19,6 @@ draft: false
 featured: false
 ---
 
-# Avis et test Gemini 2026 : le couteau suisse de Google
-
 Imaginez un couteau suisse. Il a une lame, des ciseaux, un tournevis et une petite lime. Chaque outil sert à quelque chose.
 
 Maintenant, imaginez que ce couteau soit relié à toute la maison Google. Chaque petit outil ouvre une porte : votre boîte mail, vos documents, votre agenda et même vos recherches sur Internet.

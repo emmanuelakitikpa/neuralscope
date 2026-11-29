@@ -42,7 +42,7 @@ Here is a quick overview of our ranking. For details, read our analysis below.
 | Jasper | Writing | Marketing & Enterprise | $39/mo |
 | Copy.ai | Writing | Sales teams | Free / $49/mo |
 | Synthesia | Video | Professional video avatars | $29/mo |
-| ElevenLabs | Voice | Realistic speech synthesis | Free / $5/mo |
+| ElevenLabs | Voice | Realistic speech synthesis | Free / $6/mo |
 | Zapier | Automation | Connecting apps | Free / $20/mo |
 | Make | Automation | Visual automation | Free / $9/mo |
 

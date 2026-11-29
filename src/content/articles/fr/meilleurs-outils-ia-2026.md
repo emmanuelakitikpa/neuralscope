@@ -42,7 +42,7 @@ Voici un aperçu rapide de notre classement. Pour les détails, lisez nos analys
 | Jasper | Rédaction | Marketing & Entreprise | 39$/mois |
 | Copy.ai | Rédaction | Équipes commerciales | Gratuit / 49$/mois |
 | Synthesia | Vidéo | Avatars vidéo pro | 29$/mois |
-| ElevenLabs | Voix | Synthèse vocale réaliste | Gratuit / 5$/mois |
+| ElevenLabs | Voix | Synthèse vocale réaliste | Gratuit / 6$/mois |
 | Zapier | Automatisation | Connecter des apps | Gratuit / 20$/mois |
 | Make | Automatisation | Automatisation visuelle | Gratuit / 9$/mois |
 

@@ -19,8 +19,6 @@ draft: false
 featured: false
 ---
 
-# Gemini Review 2026: Google's Swiss Army Knife
-
 Imagine a Swiss Army knife. It has a blade, scissors, a screwdriver, and a little file. Each tool has its own job.
 
 Now imagine that this knife is connected to your entire Google home. Every little tool opens a door: your email, your documents, your calendar, and other services.
