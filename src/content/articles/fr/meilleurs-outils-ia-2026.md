@@ -136,6 +136,16 @@ Développé par Anthropic, [Claude](https://claude.ai) s'est imposé comme le me
 **Ce que l'on aime :** La puissance de l'outil et son prix très compétitif (dès 9$/mois).
 **Ce qu'il faut améliorer :** La courbe d'apprentissage est un peu plus raide que celle de Zapier.
 
+## Nos tests complets
+
+Vous voulez aller plus loin ? Voici nos analyses détaillées, outil par outil :
+
+- [Avis et test ChatGPT 2026](/neuralscope/fr/articles/test-chatgpt-2026/)
+- [Avis et test Claude 2026](/neuralscope/fr/articles/test-claude-2026/)
+- [Avis et test Gemini 2026](/neuralscope/fr/articles/gemini-2026/)
+- [Avis et test Perplexity 2026](/neuralscope/fr/articles/test-perplexity-2026/)
+- [Avis et Test ElevenLabs 2026](/neuralscope/fr/articles/test-elevenlabs-2026/)
+
 ## Comment choisir son outil IA ?
 
 Pour faire le bon choix parmi tous ces outils, posez-vous les bonnes questions :

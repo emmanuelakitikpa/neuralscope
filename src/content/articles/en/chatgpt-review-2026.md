@@ -3,7 +3,7 @@ title: "ChatGPT Review 2026: Is It Still the Best AI Tool?"
 description: "An honest review of ChatGPT in 2026: features, pricing, pros and cons. Is it still the best AI assistant for your needs?"
 lang: "en"
 slug: "chatgpt-review-2026"
-translationKey: "chatgpt-test-2026"
+translationKey: "chatgpt-review-2026"
 category: "ai-tools"
 type: "review"
 pubDate: 2026-12-02
