@@ -2,7 +2,7 @@
 title: "Gemini Review 2026: Google's Swiss Army Knife"
 description: "Discover our Gemini 2026 review: features, Google integrations, pricing, strengths, weaknesses, and comparison with ChatGPT, Claude, and Perplexity."
 lang: "en"
-slug: "gemini-2026"
+slug: "gemini-review-2026"
 translationKey: "gemini-2026"
 category: "ai-tools"
 type: "review"
