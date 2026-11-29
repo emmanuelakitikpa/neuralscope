@@ -63,7 +63,7 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
     <div class="grid">
       {latestArticles.map((article) => (
         <a href={`${base}/${lang}/articles/${article.data.slug}/`} class="card article-card">
-          <span class="tag">{article.data.tag || article.data.category}</span>
+          <span class="tag">{article.data.category}</span>
           <h3>{article.data.title}</h3>
           <p>{article.data.description}</p>
           <span class="read-more">
