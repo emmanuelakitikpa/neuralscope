@@ -2,6 +2,7 @@
 import { ui, type Lang } from '../i18n/ui';
 import { siteAssetUrl } from '../i18n/utils';
 import { getCollection } from 'astro:content';
+import ArticleCard from './ArticleCard.astro';
 
 interface Props {
   lang: Lang;
@@ -58,7 +59,7 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
 <section class="section bg-light">
   <div class="container">
     <h2>{t.categoriesTitle}</h2>
-    <div class="grid">
+    <div class="grid category-grid">
       {t.categories.map((cat) => (
         <div class="card category-card">
           <h3>{cat.name}</h3>
@@ -72,9 +73,18 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
 <section class="section">
   <div class="container">
     <h2>{t.popularTitle}</h2>
-    <div class="grid">
+    <div class="grid tool-grid">
       {t.popular.map((tool) => (
         <div class="card tool-card">
+          <img
+            class="tool-logo"
+            src={siteAssetUrl(tool.logo, base)}
+            alt=""
+            width="64"
+            height="64"
+            loading="lazy"
+            decoding="async"
+          />
           <span class="tag">{tool.tag}</span>
           <h3>{tool.name}</h3>
           <p>{tool.text}</p>
@@ -87,28 +97,13 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
 <section class="section bg-light">
   <div class="container">
     <h2>{t.latestTitle}</h2>
-    <div class="grid">
+    <div class="grid article-grid">
       {latestArticles.map((article) => (
-        <a href={`${base}/${lang}/articles/${article.data.slug}/`} class="card article-card">
-          {article.data.cover && (
-            <img
-              class="article-cover"
-              src={siteAssetUrl(article.data.cover, base)}
-              alt={article.data.title}
-              loading="lazy"
-            />
-          )}
-          <span class="tag">{article.data.category}</span>
-          <h3>{article.data.title}</h3>
-          <p>{article.data.description}</p>
-          <span class="read-more">
-            {lang === 'fr' ? 'Lire l\'article →' : 'Read article →'}
-          </span>
-        </a>
+        <ArticleCard article={article} />
       ))}
     </div>
     {latestArticles.length === 0 && (
-      <p class="empty">Aucun article publié pour le moment.</p>
+      <p class="empty">{t.emptyArticles}</p>
     )}
   </div>
 </section>
@@ -308,7 +303,10 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
   h2 { font-size: 2rem; color: #101b33; margin-bottom: 3rem; text-align: center; font-weight: 800; letter-spacing: -0.02em; }
   
   /* Grille et Cartes */
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .grid { display: grid; gap: 24px; }
+  .category-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tool-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .article-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .card { 
     background: #ffffff; 
     padding: 2.5rem; 
@@ -324,20 +322,10 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
   .category-card h3 { color: #101b33; margin: 0 0 1rem; font-size: 1.3rem; }
   .category-card p { color: #5d6b86; font-size: 1rem; line-height: 1.6; margin: 0; }
   
-  .tool-card { text-align: center; align-items: center; }
+  .tool-card { text-align: center; align-items: center; min-height: 240px; }
+  .tool-logo { display: block; width: 64px; height: 64px; margin-bottom: 0.5rem; object-fit: contain; }
   .tool-card h3 { color: #101b33; margin: 1rem 0 0.5rem; font-size: 1.3rem; }
   .tool-card p { color: #5d6b86; font-size: 0.95rem; margin: 0; }
-  
-  .article-card { text-decoration: none; }
-  .article-cover {
-    width: calc(100% + 5rem);
-    height: 180px;
-    margin: -2.5rem -2.5rem 1.2rem;
-    border-radius: 16px 16px 0 0;
-    object-fit: cover;
-  }
-  .article-card h3 { color: #101b33; margin: 0 0 1rem; font-size: 1.4rem; line-height: 1.4; }
-  .article-card p { color: #5d6b86; font-size: 0.95rem; line-height: 1.6; margin: 0 0 1.5rem; flex-grow: 1; }
   
   .tag { 
     display: inline-block; 
@@ -351,9 +339,22 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
     text-transform: uppercase; 
     letter-spacing: 0.5px; 
   }
-  .read-more { color: #3988f5; font-weight: 700; font-size: 0.95rem; margin-top: auto; }
   .empty { text-align: center; color: #5d6b86; font-style: italic; }
-  
+
+  @media (max-width: 1024px) {
+    .category-grid, .tool-grid, .article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .article-grid > :nth-child(3):last-child {
+      grid-column: 1 / -1;
+      width: calc((100% - 24px) / 2);
+      justify-self: center;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .category-grid, .tool-grid, .article-grid { grid-template-columns: minmax(0, 1fr); }
+    .article-grid > :nth-child(3):last-child { grid-column: auto; width: auto; }
+  }
+
   @media (max-width: 768px) {
     .hero { padding: 6rem 0; background-position: center; }
     .hero h1 { font-size: 2.2rem; }
