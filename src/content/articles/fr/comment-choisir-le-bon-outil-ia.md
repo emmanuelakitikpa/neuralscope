@@ -1,6 +1,6 @@
 ---
 lang: fr
-title: Comment choisir le bon outil d'intelligence artificielle manou
+title: "Comment choisir le bon outil d'intelligence artificielle "
 slug: comment-choisir-le-bon-outil-ia
 description: Une méthode pratique pour évaluer les outils IA selon vos besoins,
   votre budget, la confidentialité et votre façon de travailler.
@@ -18,7 +18,7 @@ featured: true
 ---
 Choisir un outil d'intelligence artificielle doit commencer par un problème précis à résoudre, et non par une marque populaire ou une fonctionnalité à la mode.
 
-## 1. Définissez votre besoin ellatut
+## 1. Définissez votre besoin 
 
 Notez exactement ce que vous souhaitez accomplir. Par exemple :
 
