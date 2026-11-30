@@ -1,5 +1,6 @@
 ---
 import { ui, type Lang } from '../i18n/ui';
+import { siteAssetUrl } from '../i18n/utils';
 import { getCollection } from 'astro:content';
 
 interface Props {
@@ -89,6 +90,14 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
     <div class="grid">
       {latestArticles.map((article) => (
         <a href={`${base}/${lang}/articles/${article.data.slug}/`} class="card article-card">
+          {article.data.cover && (
+            <img
+              class="article-cover"
+              src={siteAssetUrl(article.data.cover, base)}
+              alt={article.data.title}
+              loading="lazy"
+            />
+          )}
           <span class="tag">{article.data.category}</span>
           <h3>{article.data.title}</h3>
           <p>{article.data.description}</p>
@@ -320,6 +329,13 @@ const latestArticles = (await getCollection('articles', ({ data }) =>
   .tool-card p { color: #5d6b86; font-size: 0.95rem; margin: 0; }
   
   .article-card { text-decoration: none; }
+  .article-cover {
+    width: calc(100% + 5rem);
+    height: 180px;
+    margin: -2.5rem -2.5rem 1.2rem;
+    border-radius: 16px 16px 0 0;
+    object-fit: cover;
+  }
   .article-card h3 { color: #101b33; margin: 0 0 1rem; font-size: 1.4rem; line-height: 1.4; }
   .article-card p { color: #5d6b86; font-size: 0.95rem; line-height: 1.6; margin: 0 0 1.5rem; flex-grow: 1; }
   

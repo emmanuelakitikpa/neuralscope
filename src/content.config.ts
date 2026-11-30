@@ -22,11 +22,17 @@ const articles = defineCollection({
     ]),
     type: z.enum(['review', 'comparison', 'tutorial', 'guide']),
     pubDate: z.coerce.date(),
-    updatedDate: z.coerce.date().optional(),
+    updatedDate: z.preprocess(
+      (value) => (value === '' ? undefined : value),
+      z.coerce.date().optional(),
+    ),
     author: z.string().default('NeuralScope Editorial Team'),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(true),
-    cover: z.string().optional(),
+    cover: z.preprocess(
+      (value) => (value === '' || value === null ? undefined : value),
+      z.string().optional(),
+    ),
     featured: z.boolean().default(false),
   }),
 });

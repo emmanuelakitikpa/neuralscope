@@ -1,0 +1,126 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 5f3195a3-6ab8-4262-afc8-0a16fa142ad1
+  branch: main
+
+site_url: https://emmanuelakitikpa.github.io/neuralscope
+display_url: https://emmanuelakitikpa.github.io/neuralscope
+locale: fr
+publish_mode: simple
+media_folder: public/images/articles
+public_folder: /images/articles
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: articles_fr
+    label: Articles français
+    folder: src/content/articles/fr
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    slug: "{{fields.slug}}"
+    preview_path: "fr/articles/{{fields.slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: Langue, name: lang, widget: hidden, default: fr }
+      - { label: Titre, name: title, widget: string }
+      - label: Slug
+        name: slug
+        widget: string
+        hint: Partie finale de l’adresse de l’article, en minuscules et séparée par des tirets.
+      - { label: Description, name: description, widget: text }
+      - label: Catégorie
+        name: category
+        widget: select
+        options:
+          - { label: Outils IA, value: ai-tools }
+          - { label: Automatisation IA, value: ai-automation }
+          - { label: Création de contenu IA, value: ai-content-creation }
+          - { label: IA pour les entreprises, value: ai-for-business }
+          - { label: Guides et actualités IA, value: ai-guides-news }
+      - label: Type d’article
+        name: type
+        widget: select
+        options:
+          - { label: Test / avis, value: review }
+          - { label: Comparatif, value: comparison }
+          - { label: Tutoriel, value: tutorial }
+          - { label: Guide, value: guide }
+      - label: Date de publication
+        name: pubDate
+        widget: datetime
+        default: "{{now}}"
+        date_format: "YYYY-MM-DD"
+        picker_utc: true
+      - label: Date de mise à jour
+        name: updatedDate
+        widget: datetime
+        required: false
+        default: ""
+        date_format: "YYYY-MM-DD"
+        picker_utc: true
+      - { label: Auteur, name: author, widget: string, default: "Équipe éditoriale NeuralScope" }
+      - { label: Clé de traduction, name: translationKey, widget: string }
+      - { label: Tags, name: tags, widget: list, default: [] }
+      - { label: Brouillon, name: draft, widget: boolean, default: true }
+      - { label: Image de couverture, name: cover, widget: image, required: false }
+      - { label: À la une, name: featured, widget: boolean, default: false }
+      - { label: Contenu, name: body, widget: markdown }
+
+  - name: articles_en
+    label: Articles in English
+    folder: src/content/articles/en
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    slug: "{{fields.slug}}"
+    preview_path: "en/articles/{{fields.slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: Language, name: lang, widget: hidden, default: en }
+      - { label: Title, name: title, widget: string }
+      - label: Slug
+        name: slug
+        widget: string
+        hint: Final part of the article URL, in lowercase and separated by hyphens.
+      - { label: Description, name: description, widget: text }
+      - label: Category
+        name: category
+        widget: select
+        options:
+          - { label: AI tools, value: ai-tools }
+          - { label: AI automation, value: ai-automation }
+          - { label: AI content creation, value: ai-content-creation }
+          - { label: AI for business, value: ai-for-business }
+          - { label: AI guides and news, value: ai-guides-news }
+      - label: Article type
+        name: type
+        widget: select
+        options:
+          - { label: Review, value: review }
+          - { label: Comparison, value: comparison }
+          - { label: Tutorial, value: tutorial }
+          - { label: Guide, value: guide }
+      - label: Publication date
+        name: pubDate
+        widget: datetime
+        default: "{{now}}"
+        date_format: "YYYY-MM-DD"
+        picker_utc: true
+      - label: Updated date
+        name: updatedDate
+        widget: datetime
+        required: false
+        default: ""
+        date_format: "YYYY-MM-DD"
+        picker_utc: true
+      - { label: Author, name: author, widget: string, default: "NeuralScope Editorial Team" }
+      - { label: Translation key, name: translationKey, widget: string }
+      - { label: Tags, name: tags, widget: list, default: [] }
+      - { label: Draft, name: draft, widget: boolean, default: true }
+      - { label: Cover image, name: cover, widget: image, required: false }
+      - { label: Featured, name: featured, widget: boolean, default: false }
+      - { label: Content, name: body, widget: markdown }
