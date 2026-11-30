@@ -2,6 +2,7 @@
 import { ui, navKeys, legalKeys, type Lang } from '../i18n/ui';
 import { pageUrl, pageAbs } from '../i18n/utils';
 import CookieBanner from '../components/CookieBanner.astro';
+import Newsletter from '../components/Newsletter.astro';
 
 interface Props {
   lang: Lang;
@@ -19,6 +20,7 @@ const canonical = pageAbs(lang, pageKey);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const legalLabels = ui[lang].pagesText;
 const year = new Date().getFullYear();
+const isArticle = /\/articles\/[^/]+/.test(Astro.url.pathname);
 ---
 
 <!doctype html>
@@ -98,6 +100,8 @@ const year = new Date().getFullYear();
     <main>
       <slot />
     </main>
+
+    {isArticle && <Newsletter lang={lang} />}
 
     <footer class="site-footer">
       <div class="container footer-grid">
