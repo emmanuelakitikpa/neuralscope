@@ -7,7 +7,7 @@ translationKey: "perplexity-2026"
 category: "ai-tools"
 type: "review"
 pubDate: 2026-11-29
-author: "NeuralScope Editorial Team"
+author: "[NeuralScope Editorial Team](/en/team)"
 tags: ["Perplexity", "AI search", "students", "AI tools"]
 draft: false
 featured: false

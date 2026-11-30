@@ -1,0 +1,37 @@
+---
+const props = Astro.props;
+const data = props.frontmatter || props.data || props.entry?.data || props;
+const title = data.title || "NeuralScope";
+const description = data.description || "";
+const pubDate = data.pubDate || new Date().toISOString();
+const author = data.author || "NeuralScope";
+const rating = data.rating || "4.5";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "itemReviewed": {
+    "@type": "SoftwareApplication",
+    "name": title.split(':')[0].replace('Avis et test', '').replace('Review', '').replace('Avis', '').trim(),
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web"
+  },
+  "reviewRating": {
+    "@type": "Rating",
+    "ratingValue": rating,
+    "bestRating": "10"
+  },
+  "author": {
+    "@type": "Person",
+    "name": author,
+    "url": "https://neuralscope.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "NeuralScope"
+  },
+  "datePublished": pubDate,
+  "description": description
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

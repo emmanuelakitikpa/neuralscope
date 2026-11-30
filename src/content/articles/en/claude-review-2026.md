@@ -7,7 +7,7 @@ translationKey: "claude-review-2026"
 category: "ai-tools"
 type: "review"
 pubDate: 2026-12-03
-author: "NeuralScope Editorial Team"
+author: "[NeuralScope Editorial Team](/en/team)"
 tags: ["Claude", "Anthropic", "review", "chatbot", "AI tools"]
 draft: false
 featured: false

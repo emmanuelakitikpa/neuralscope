@@ -7,7 +7,7 @@ translationKey: "choose-right-ai-tool"
 category: "ai-guides-news"
 type: "guide"
 pubDate: 2026-11-27
-author: "NeuralScope Editorial Team"
+author: "[NeuralScope Editorial Team](/en/team)"
 tags: ["AI tools", "productivity", "beginners"]
 draft: false
 featured: true

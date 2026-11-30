@@ -7,7 +7,7 @@ translationKey: "best-ai-tools-2026"
 category: "ai-tools"
 type: "comparison"
 pubDate: 2026-12-01
-author: "NeuralScope Editorial Team"
+author: "[NeuralScope Editorial Team](/en/team)"
 tags: ["AI tools", "comparison", "chatbot", "automation", "2026"]
 draft: false
 featured: true

@@ -7,7 +7,7 @@ translationKey: "chatgpt-review-2026"
 category: "ai-tools"
 type: "review"
 pubDate: 2026-12-02
-author: "NeuralScope Editorial Team"
+author: "[NeuralScope Editorial Team](/en/team)"
 tags: ["ChatGPT", "OpenAI", "review", "chatbot"]
 draft: false
 featured: false

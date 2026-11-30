@@ -7,7 +7,7 @@ translationKey: "gemini-2026"
 category: "ai-tools"
 type: "review"
 pubDate: 2026-11-28
-author: "NeuralScope Editorial Team"
+author: "[NeuralScope Editorial Team](/fr/equipe)"
 tags:
   - Gemini
   - Google
