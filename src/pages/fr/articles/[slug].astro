@@ -3,6 +3,7 @@ import SchemaOrg from "../../../components/SchemaOrg.astro";
 import { siteAssetUrl } from '../../../i18n/utils';
 import { getCollection, render } from 'astro:content';
 import AdSlot from '../../../components/AdSlot.astro';
+import Newsletter from '../../../components/Newsletter.astro';
 
 export async function getStaticPaths() {
   const all = await getCollection('articles', ({ data }) => !data.draft);
@@ -121,6 +122,7 @@ const enUrl = translation
       <p class="tags">Thèmes : {post.data.tags.join(' · ')}</p>
     )}
   </main>
+  <Newsletter lang="fr" />
   <footer class="site-footer">
     <div class="container">© {new Date().getFullYear()} NeuralScope. Comprendre l'IA. Mieux choisir. Travailler plus intelligemment.</div>
   </footer>

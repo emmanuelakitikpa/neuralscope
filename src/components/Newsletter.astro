@@ -3,11 +3,7 @@ interface Props {
   lang?: 'fr' | 'en';
 }
 
-// =========================================================================
-// COLLER TON "FORM ACTION URL" BREVO (OU MAILCHIMP) CI-DESSOUS :
-// Exemple Brevo : "https://sibforms.com/serve/MUIF..."
-// =========================================================================
-const BREVO_FORM_ACTION_URL = "https://COLLE-TON-URL-BREVO-ICI";
+const BREVO_FORM_ACTION_URL = "https://0d4e4c43.sibforms.com/serve/MUIFACH_e1hK6HaT1Q3N6DR1cTMVakp-HpjLPjvb4BUCYxb7dKrMi_dd40Db0CUmbsYqF6RzSm67t5OH8dg6mEpG5c1UBq_YWTJnSSy61uokpmt2QIysnfcv7W4ZNJdnH3LumYRoilHuz4bVsrMQPIxOHE72rGiYDl1ydiF3bCZRqrA8eSlJaT2E88fCs8e-b5Ot-yNmQrEIDWZWJA==";
 
 const detectedLang = Astro.url.pathname.includes('/fr/') ? 'fr' : 'en';
 const lang = Astro.props.lang ?? detectedLang;
@@ -48,6 +44,15 @@ const copy = {
       method="POST"
       target="_blank"
     >
+      <input
+        class="ns-honeypot"
+        type="text"
+        name="email_address_check"
+        value=""
+        tabindex="-1"
+        autocomplete="off"
+        aria-hidden="true"
+      />
       <div class="ns-newsletter__controls">
         <label class="ns-sr-only" for="ns-newsletter-email">
           {copy.placeholder}
@@ -115,6 +120,11 @@ const copy = {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
+  }
+
+  .ns-honeypot {
+    position: absolute;
+    left: -5000px;
   }
 
   .ns-newsletter__input {
