@@ -16,18 +16,17 @@ tags:
 draft: false
 featured: true
 ---
-
 Choisir un outil d'intelligence artificielle doit commencer par un problème précis à résoudre, et non par une marque populaire ou une fonctionnalité à la mode.
 
-## 1. Définissez votre besoin
+## 1. Définissez votre besoin ellatut
 
 Notez exactement ce que vous souhaitez accomplir. Par exemple :
 
-- Rechercher et résumer des informations.
-- Rédiger ou améliorer du contenu.
-- Générer des images ou des vidéos.
-- Automatiser des tâches répétitives.
-- Organiser votre travail et gagner du temps.
+* Rechercher et résumer des informations.
+* Rédiger ou améliorer du contenu.
+* Générer des images ou des vidéos.
+* Automatiser des tâches répétitives.
+* Organiser votre travail et gagner du temps.
 
 Un outil qui réalise une tâche particulière avec excellence peut être plus utile qu'une plateforme proposant des dizaines de fonctionnalités inutilisées.
 
