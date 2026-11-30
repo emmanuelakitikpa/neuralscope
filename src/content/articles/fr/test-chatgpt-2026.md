@@ -231,3 +231,12 @@ C'est gratuit, et il faut moins de deux minutes pour commencer. Vous écrivez vo
 ---
 
 > **En toute honnêteté :** certains liens de cet article sont des liens d'affiliation. Si vous achetez un service grâce à eux, nous pouvons recevoir une petite commission. Cela ne vous coûte rien de plus. Et cela ne change pas notre avis : nous testons chaque outil nous-mêmes, et nous parlons aussi de ses défauts.
+
+---
+
+## Pour aller plus loin
+
+- Comparez les principaux assistants dans notre guide des [Meilleurs outils IA 2026](/neuralscope/fr/articles/meilleurs-outils-ia-2026/)
+- Lisez notre [test complet de Claude en 2026](/neuralscope/fr/articles/test-claude-2026/) pour l'écriture longue et le code
+- Découvrez notre [test de Perplexity en 2026](/neuralscope/fr/articles/test-perplexity-2026/) pour la recherche avec sources vérifiables
+- Consultez notre [test de Gemini en 2026](/neuralscope/fr/articles/gemini-2026/) pour l'écosystème Google Workspace
