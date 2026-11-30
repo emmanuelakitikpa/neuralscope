@@ -1,14 +1,18 @@
 ---
-title: "Comment choisir le bon outil d'intelligence artificielle"
-description: "Une méthode pratique pour évaluer les outils IA selon vos besoins, votre budget, la confidentialité et votre façon de travailler."
-lang: "fr"
-slug: "comment-choisir-le-bon-outil-ia"
-translationKey: "choose-right-ai-tool"
-category: "ai-guides-news"
-type: "guide"
+lang: fr
+title: Comment choisir le bon outil d'intelligence artificielle manou
+slug: comment-choisir-le-bon-outil-ia
+description: Une méthode pratique pour évaluer les outils IA selon vos besoins,
+  votre budget, la confidentialité et votre façon de travailler.
+category: ai-guides-news
+type: guide
 pubDate: 2026-11-27
-author: "Équipe éditoriale NeuralScope"
-tags: ["outils IA", "productivité", "débutants"]
+author: Équipe éditoriale NeuralScope
+translationKey: choose-right-ai-tool
+tags:
+  - outils IA
+  - productivité
+  - débutants
 draft: false
 featured: true
 ---
