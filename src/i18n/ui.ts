@@ -54,6 +54,11 @@ export const ui = {
       text: 'Independent reviews, side-by-side comparisons and practical tutorials for the AI tools that matter.',
       search: 'Search AI tools, reviews, guides...',
       button: 'Search',
+      searchLabel: 'Search the site',
+      searchResults: 'Search results',
+      searchLoading: 'Searching...',
+      searchNoResults: 'No results found.',
+      searchError: 'Search is temporarily unavailable. Please try again.',
     },
     categoriesTitle: 'Browse by category',
     categories: [
@@ -114,6 +119,11 @@ export const ui = {
       text: "Tests indépendants, comparatifs côte à côte et tutoriels pratiques pour les outils d'IA qui comptent.",
       search: "Rechercher un outil IA, un test, un guide...",
       button: 'Rechercher',
+      searchLabel: 'Rechercher sur le site',
+      searchResults: 'Résultats de recherche',
+      searchLoading: 'Recherche en cours...',
+      searchNoResults: 'Aucun résultat trouvé.',
+      searchError: 'La recherche est temporairement indisponible. Réessayez.',
     },
     categoriesTitle: 'Parcourir par catégorie',
     categories: [
