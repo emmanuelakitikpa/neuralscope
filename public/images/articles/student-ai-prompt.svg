@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Structure of an effective student prompt</title>
+  <desc id="desc">A prompt divided into goal, audience, source limits and checking criteria</desc>
+  <rect width="1000" height="420" rx="24" fill="#17233c"/>
+  <g font-family="Arial,sans-serif" fill="#fff">
+    <text x="60" y="72" font-size="30" font-weight="bold">Write a better study prompt</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="24" fill="#17233c">
+    <rect x="60" y="120" width="410" height="90" rx="18" fill="#dce7ff"/>
+    <text x="265" y="175" text-anchor="middle">Goal: explain or practice</text>
+    <rect x="530" y="120" width="410" height="90" rx="18" fill="#e7dfff"/>
+    <text x="735" y="175" text-anchor="middle">Audience: my level</text>
+    <rect x="60" y="250" width="410" height="90" rx="18" fill="#dff5ea"/>
+    <text x="265" y="305" text-anchor="middle">Sources: only these notes</text>
+    <rect x="530" y="250" width="410" height="90" rx="18" fill="#fff1cf"/>
+    <text x="735" y="305" text-anchor="middle">Check: questions and gaps</text>
+  </g>
+</svg>

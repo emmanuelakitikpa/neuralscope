@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">A responsible AI study workflow</title>
+  <desc id="desc">Five connected steps: material, AI summary, active practice, source check and final revision</desc>
+  <rect width="1000" height="420" rx="24" fill="#fff"/>
+  <g stroke="#17233c" stroke-width="8" fill="none">
+    <path d="M180 210h100M380 210h100M580 210h100M780 210h100"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#17233c">
+    <g><circle cx="130" cy="210" r="58" fill="#dce7ff"/><text y="218" x="130">Source</text></g>
+    <g><circle cx="330" cy="210" r="58" fill="#e7dfff"/><text y="218" x="330">AI summary</text></g>
+    <g><circle cx="530" cy="210" r="58" fill="#dff5ea"/><text y="218" x="530">Practice</text></g>
+    <g><circle cx="730" cy="210" r="58" fill="#fff1cf"/><text y="218" x="730">Check</text></g>
+    <g><circle cx="930" cy="210" r="58" fill="#ffdfe1"/><text y="218" x="930">Revise</text></g>
+  </g>
+</svg>
