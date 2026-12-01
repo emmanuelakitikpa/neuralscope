@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Safe use of a coding agent</title>
+  <desc id="desc">Four safeguards: scope, review, tests and permissions</desc>
+  <rect width="1000" height="420" rx="24" fill="#17233c"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" font-size="24" fill="#17233c">
+    <rect x="60" y="120" width="190" height="180" rx="24" fill="#dce7ff"/><text x="155" y="220">Small scope</text>
+    <rect x="290" y="120" width="190" height="180" rx="24" fill="#e7dfff"/><text x="385" y="220">Diff review</text>
+    <rect x="520" y="120" width="190" height="180" rx="24" fill="#dff5ea"/><text x="615" y="220">Run tests</text>
+    <rect x="750" y="120" width="190" height="180" rx="24" fill="#fff1cf"/><text x="845" y="220">Least access</text>
+  </g>
+</svg>

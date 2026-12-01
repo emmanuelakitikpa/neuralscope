@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AI coding assistants compared</title>
+  <desc id="desc">Code editor with four AI assistant tiles and a merge arrow</desc>
+  <rect width="1200" height="630" rx="32" fill="#f4f7fb"/>
+  <rect x="120" y="100" width="650" height="430" rx="28" fill="#17233c"/>
+  <rect x="170" y="150" width="550" height="330" rx="18" fill="#fff"/>
+  <g fill="#17233c" font-family="monospace" font-size="32"><text x="210" y="220">if (reviewed) {</text><text x="210" y="280">  build();</text><text x="210" y="340">  test();</text><text x="210" y="400">}</text></g>
+  <g><rect x="830" y="120" width="280" height="90" rx="24" fill="#dce7ff"/><rect x="830" y="230" width="280" height="90" rx="24" fill="#dff5ea"/><rect x="830" y="340" width="280" height="90" rx="24" fill="#fff1cf"/><rect x="830" y="450" width="280" height="90" rx="24" fill="#e7dfff"/></g>
+  <g font-family="Arial,sans-serif" font-size="26" fill="#17233c" text-anchor="middle"><text x="970" y="174">Claude Code</text><text x="970" y="284">Codex</text><text x="970" y="394">Copilot</text><text x="970" y="504">Free options</text></g>
+</svg>
