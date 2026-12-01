@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Freelancer AI client workflow</title>
+  <desc id="desc">Four steps from client brief to proposal, production, review and invoice</desc>
+  <rect width="1000" height="420" rx="24" fill="#17233c"/>
+  <g stroke="#fff" stroke-width="8" fill="none"><path d="M210 210h110M420 210h110M630 210h110"/></g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" font-size="22" fill="#17233c">
+    <circle cx="155" cy="210" r="72" fill="#dce7ff"/><text x="155" y="218">Brief</text>
+    <circle cx="385" cy="210" r="72" fill="#e7dfff"/><text x="385" y="218">Proposal</text>
+    <circle cx="615" cy="210" r="72" fill="#dff5ea"/><text x="615" y="218">Create</text>
+    <circle cx="845" cy="210" r="72" fill="#fff1cf"/><text x="845" y="218">Review</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Small AI budget for freelancers</title>
+  <desc id="desc">A budget split into free writing, design and research tools before adding a paid subscription</desc>
+  <rect width="1000" height="420" rx="24" fill="#fff"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="70" y="115" width="220" height="180" rx="24" fill="#dce7ff"/>
+    <text x="180" y="190" font-size="28" fill="#17233c">1. Free</text>
+    <text x="180" y="235" font-size="20" fill="#17233c">Chat and drafting</text>
+    <rect x="390" y="115" width="220" height="180" rx="24" fill="#dff5ea"/>
+    <text x="500" y="190" font-size="28" fill="#17233c">2. Test</text>
+    <text x="500" y="235" font-size="20" fill="#17233c">Real client work</text>
+    <rect x="710" y="115" width="220" height="180" rx="24" fill="#fff1cf"/>
+    <text x="820" y="190" font-size="28" fill="#17233c">3. Pay</text>
+    <text x="820" y="235" font-size="20" fill="#17233c">Only with saved time</text>
+  </g>
+</svg>
