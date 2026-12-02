@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">AI assistant review checklist</title>
+  <desc id="desc">Four practical checks before use: verify sources, protect privacy, confirm access and region, and review price.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f8fc"/>
+      <stop offset="1" stop-color="#e9f0f7"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#18314b"/>
+      <stop offset="1" stop-color="#284968"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="420" rx="26" fill="url(#paper)"/>
+  <rect x="0" y="0" width="1000" height="112" rx="26" fill="url(#header)"/>
+  <path d="M0 86v26h1000V86" fill="url(#header)"/>
+  <text x="48" y="52" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">BEFORE YOU RELY ON IT</text>
+  <text x="48" y="81" fill="#c6d6e5" font-family="Arial, Helvetica, sans-serif" font-size="15">Four checks for a more informed choice</text>
+  <g transform="translate(44 145)">
+    <rect width="438" height="100" rx="16" fill="#fff" stroke="#d8e2ec"/>
+    <circle cx="51" cy="50" r="25" fill="#e4f4f0"/>
+    <path d="M43 50l6 6 12-14" fill="none" stroke="#308b79" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="94" y="45" fill="#24374d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Verify sources</text>
+    <text x="94" y="70" fill="#617287" font-family="Arial, Helvetica, sans-serif" font-size="14">Open references and confirm important claims.</text>
+    <circle cx="404" cy="50" r="13" fill="#f1f6fa" stroke="#cbd8e4"/>
+    <path d="M398 50h12M404 44v12" stroke="#71859a" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(518 145)">
+    <rect width="438" height="100" rx="16" fill="#fff" stroke="#d8e2ec"/>
+    <circle cx="51" cy="50" r="25" fill="#e9eef9"/>
+    <rect x="40" y="43" width="22" height="18" rx="3" fill="none" stroke="#586f9e" stroke-width="2.5"/>
+    <path d="M44 43v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#586f9e" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="94" y="45" fill="#24374d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Protect privacy</text>
+    <text x="94" y="70" fill="#617287" font-family="Arial, Helvetica, sans-serif" font-size="14">Check data settings; avoid sharing secrets.</text>
+    <circle cx="404" cy="50" r="13" fill="#f1f6fa" stroke="#cbd8e4"/>
+    <path d="M398 50h12M404 44v12" stroke="#71859a" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(44 268)">
+    <rect width="438" height="100" rx="16" fill="#fff" stroke="#d8e2ec"/>
+    <circle cx="51" cy="50" r="25" fill="#fff2df"/>
+    <path d="M51 34v18l12 7" fill="none" stroke="#a87933" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="51" cy="50" r="17" fill="none" stroke="#a87933" stroke-width="2.5"/>
+    <text x="94" y="45" fill="#24374d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Confirm access and region</text>
+    <text x="94" y="70" fill="#617287" font-family="Arial, Helvetica, sans-serif" font-size="14">Check availability where and how you work.</text>
+    <circle cx="404" cy="50" r="13" fill="#f1f6fa" stroke="#cbd8e4"/>
+    <path d="M398 50h12M404 44v12" stroke="#71859a" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(518 268)">
+    <rect width="438" height="100" rx="16" fill="#fff" stroke="#d8e2ec"/>
+    <circle cx="51" cy="50" r="25" fill="#f2eafb"/>
+    <path d="M38 43h26M41 49h20M45 55h12" stroke="#80639e" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="94" y="45" fill="#24374d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Review price</text>
+    <text x="94" y="70" fill="#617287" font-family="Arial, Helvetica, sans-serif" font-size="14">Compare plan limits with your real usage.</text>
+    <circle cx="404" cy="50" r="13" fill="#f1f6fa" stroke="#cbd8e4"/>
+    <path d="M398 50h12M404 44v12" stroke="#71859a" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

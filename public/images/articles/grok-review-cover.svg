@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AI assistant review cover illustration</title>
+  <desc id="desc">An abstract AI assistant interface connects a live conversation, a research document, and a private workspace.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b33"/>
+      <stop offset=".58" stop-color="#172947"/>
+      <stop offset="1" stop-color="#263b58"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#89e4d1"/>
+      <stop offset="1" stop-color="#69a9ff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#263955"/>
+      <stop offset="1" stop-color="#1b2b45"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="850" cy="317" r="205" fill="#6ecfc8" opacity=".12" filter="url(#glow)"/>
+  <path d="M0 530C230 465 355 610 587 548s390-92 613-6v88H0z" fill="#0c172d" opacity=".48"/>
+  <g fill="none" stroke="#7990ad" stroke-opacity=".18">
+    <path d="M60 105h350M60 121h225M910 100h220M965 116h165"/>
+    <circle cx="1090" cy="505" r="74"/>
+    <circle cx="1090" cy="505" r="104"/>
+    <path d="M1070 401v208M986 505h208"/>
+  </g>
+  <text x="74" y="214" fill="#9bb0c9" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">NEURALSCOPE  /  FIELD GUIDE</text>
+  <text x="70" y="298" fill="#f3f7fc" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700">AI ASSISTANT</text>
+  <text x="70" y="367" fill="#f3f7fc" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700">REVIEW</text>
+  <rect x="74" y="400" width="76" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="74" y="446" fill="#b9c9dc" font-family="Arial, Helvetica, sans-serif" font-size="22">A practical look at where an assistant fits</text>
+  <text x="74" y="477" fill="#b9c9dc" font-family="Arial, Helvetica, sans-serif" font-size="22">— and what to check before you use it.</text>
+
+  <g transform="translate(646 136)">
+    <path d="M210 130 101 60M265 137l91-75M231 191l9 128" fill="none" stroke="#76cfc9" stroke-width="3" stroke-dasharray="7 9" opacity=".8"/>
+    <circle cx="210" cy="160" r="111" fill="#70d1c9" opacity=".09"/>
+    <circle cx="210" cy="160" r="88" fill="#1b2b45" stroke="url(#accent)" stroke-width="3"/>
+    <circle cx="210" cy="160" r="70" fill="url(#card)" stroke="#7595b5" stroke-opacity=".35"/>
+    <path d="M178 157c0-18 14-32 32-32s32 14 32 32v19c0 18-14 32-32 32s-32-14-32-32z" fill="none" stroke="#a8eee0" stroke-width="4"/>
+    <path d="M193 158h.5M227 158h.5M195 180c8 8 22 8 30 0" stroke="#a8eee0" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="194" cy="105" r="4" fill="#8de3d5"/>
+    <circle cx="244" cy="220" r="4" fill="#8de3d5"/>
+  </g>
+
+  <g transform="translate(661 144)">
+    <rect x="0" y="0" width="142" height="90" rx="17" fill="url(#card)" stroke="#7089a7" stroke-opacity=".7"/>
+    <circle cx="25" cy="25" r="8" fill="#8de3d5"/>
+    <path d="M42 25h75M18 48h103M18 64h70" stroke="#b3c5d9" stroke-width="5" stroke-linecap="round" opacity=".76"/>
+    <path d="M28 90v12l15-12" fill="#263955" stroke="#7089a7" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(990 151)">
+    <rect x="0" y="0" width="140" height="96" rx="17" fill="url(#card)" stroke="#7089a7" stroke-opacity=".7"/>
+    <path d="M20 24h48M20 39h92M20 54h80" stroke="#b3c5d9" stroke-width="5" stroke-linecap="round" opacity=".76"/>
+    <path d="m93 74 9 9 18-20" fill="none" stroke="#8de3d5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(806 459)">
+    <rect x="0" y="0" width="150" height="93" rx="17" fill="url(#card)" stroke="#7089a7" stroke-opacity=".7"/>
+    <rect x="18" y="18" width="31" height="31" rx="8" fill="#344c69"/>
+    <path d="M28 33h11M33.5 27v12M61 25h70M61 42h56M19 66h111" stroke="#b3c5d9" stroke-width="5" stroke-linecap="round" opacity=".76"/>
+  </g>
+</svg>
