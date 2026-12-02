@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">A small-business AI workflow</title>
+  <desc id="desc">Choose one repetitive task, ask an AI assistant for a draft, have a person check and edit it, then automate only after the process is stable.</desc>
+  <rect width="1000" height="420" rx="24" fill="#fff"/>
+  <text x="48" y="58" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17233c">A simple, human-led workflow</text>
+  <text x="48" y="91" font-family="Arial,sans-serif" font-size="17" fill="#53627a">Test the task by hand before adding automation.</text>
+  <g fill="none" stroke="#17233c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M230 220h31m-12-11 12 11-12 11"/>
+    <path d="M470 220h31m-12-11 12 11-12 11"/>
+    <path d="M710 220h31m-12-11 12 11-12 11"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17233c">
+    <g>
+      <rect x="38" y="139" width="192" height="158" rx="20" fill="#dce7ff" stroke="#17233c" stroke-width="3"/>
+      <circle cx="72" cy="174" r="19" fill="#fff" stroke="#17233c" stroke-width="3"/>
+      <text x="72" y="181" font-size="20" font-weight="700">1</text>
+      <text x="134" y="221" font-size="21" font-weight="700">Pick a repeat</text>
+      <text x="134" y="251" font-size="17">task</text>
+      <text x="134" y="277" font-size="15" fill="#53627a">e.g. FAQs, notes</text>
+    </g>
+    <g>
+      <rect x="278" y="139" width="192" height="158" rx="20" fill="#e7dfff" stroke="#17233c" stroke-width="3"/>
+      <circle cx="312" cy="174" r="19" fill="#fff" stroke="#17233c" stroke-width="3"/>
+      <text x="312" y="181" font-size="20" font-weight="700">2</text>
+      <text x="374" y="221" font-size="21" font-weight="700">Ask AI to</text>
+      <text x="374" y="251" font-size="17">draft a first pass</text>
+      <text x="374" y="277" font-size="15" fill="#53627a">Give clear context</text>
+    </g>
+    <g>
+      <rect x="518" y="139" width="192" height="158" rx="20" fill="#dff5ea" stroke="#17233c" stroke-width="3"/>
+      <circle cx="552" cy="174" r="19" fill="#fff" stroke="#17233c" stroke-width="3"/>
+      <text x="552" y="181" font-size="20" font-weight="700">3</text>
+      <text x="614" y="221" font-size="21" font-weight="700">Human checks</text>
+      <text x="614" y="251" font-size="17">facts, tone, privacy</text>
+      <text x="614" y="277" font-size="15" fill="#53627a">Edit before sending</text>
+    </g>
+    <g>
+      <rect x="758" y="139" width="204" height="158" rx="20" fill="#fff1cf" stroke="#17233c" stroke-width="3"/>
+      <circle cx="792" cy="174" r="19" fill="#fff" stroke="#17233c" stroke-width="3"/>
+      <text x="792" y="181" font-size="20" font-weight="700">4</text>
+      <text x="860" y="221" font-size="21" font-weight="700">Automate</text>
+      <text x="860" y="251" font-size="17">only when stable</text>
+      <text x="860" y="277" font-size="15" fill="#53627a">Review results often</text>
+    </g>
+  </g>
+  <rect x="200" y="333" width="600" height="48" rx="24" fill="#f4f7fb"/>
+  <text x="500" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#17233c">Keep the person responsible for the final result.</text>
+</svg>

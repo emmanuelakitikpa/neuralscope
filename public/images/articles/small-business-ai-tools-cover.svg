@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AI tools for small businesses</title>
+  <desc id="desc">A small business owner reviews an AI-drafted customer reply on a laptop, with a simple path from repetitive task to human check to careful automation.</desc>
+  <rect width="1200" height="630" rx="32" fill="#f4f7fb"/>
+  <circle cx="1010" cy="128" r="220" fill="#dce7ff"/>
+  <circle cx="160" cy="540" r="175" fill="#e7dfff"/>
+  <text x="88" y="130" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#53627a">A PRACTICAL STARTER GUIDE</text>
+  <text x="88" y="225" font-family="Arial,sans-serif" font-size="68" font-weight="700" fill="#17233c">AI tools for</text>
+  <text x="88" y="305" font-family="Arial,sans-serif" font-size="68" font-weight="700" fill="#17233c">small businesses</text>
+  <text x="92" y="362" font-family="Arial,sans-serif" font-size="28" fill="#53627a">Start small. Keep a human in the loop.</text>
+  <g transform="translate(88 424)" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#17233c">
+    <rect x="0" y="0" width="184" height="58" rx="29" fill="#fff" stroke="#17233c" stroke-width="3"/>
+    <text x="92" y="37">Repeat task</text>
+    <path d="M194 29h32m-12-10 12 10-12 10" fill="none" stroke="#17233c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="238" y="0" width="184" height="58" rx="29" fill="#e7dfff" stroke="#17233c" stroke-width="3"/>
+    <text x="330" y="37">AI draft</text>
+    <path d="M432 29h32m-12-10 12 10-12 10" fill="none" stroke="#17233c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="476" y="0" width="184" height="58" rx="29" fill="#dff5ea" stroke="#17233c" stroke-width="3"/>
+    <text x="568" y="37">Human check</text>
+  </g>
+  <g>
+    <rect x="800" y="186" width="320" height="254" rx="24" fill="#fff" stroke="#17233c" stroke-width="8"/>
+    <rect x="824" y="210" width="272" height="186" rx="12" fill="#17233c"/>
+    <rect x="845" y="232" width="230" height="48" rx="12" fill="#dce7ff"/>
+    <circle cx="866" cy="256" r="9" fill="#6c63ff"/>
+    <text x="884" y="264" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#17233c">Customer asks a question</text>
+    <rect x="845" y="294" width="230" height="82" rx="12" fill="#fff"/>
+    <text x="862" y="321" font-family="Arial,sans-serif" font-size="17" fill="#53627a">AI suggests a reply</text>
+    <path d="M862 340h190M862 356h148" stroke="#c7d0de" stroke-width="6" stroke-linecap="round"/>
+    <path d="M870 440h180l35 25H835z" fill="#17233c"/>
+    <rect x="912" y="449" width="96" height="8" rx="4" fill="#dce7ff"/>
+    <circle cx="1080" cy="156" r="38" fill="#dff5ea" stroke="#17233c" stroke-width="5"/>
+    <path d="m1063 156 12 12 23-26" fill="none" stroke="#17233c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1080 194v19" stroke="#17233c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="850" y="534" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#17233c">Automate only when it’s stable</text>
+</svg>
