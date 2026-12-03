@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import StartCard from './StartCard.astro';
+const { lang } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const t = {
+  en: { h1: 'Start here', intro: 'Our best guides to choose and use AI tools.', top: 'Essential reads', more: 'Read the article' },
+  fr: { h1: 'À lire en premier', intro: 'Nos meilleurs guides pour choisir et utiliser les outils IA.', top: 'Les incontournables', more: "Lire l'article" },
+}[lang];
+const labels = {
+  'ai-tools': { en: 'AI Tools', fr: 'Outils IA' },
+};
+const label = (c) => labels[c]?.[lang] ?? c;
+const all = (await getCollection('articles')).filter((p) => p.data.lang === lang && !p.data.draft);
+const top = all.filter((p) => p.data.featuredRank).sort((a, b) => a.data.featuredRank - b.data.featuredRank).slice(0, 12);
+const groups = {};
+for (const p of all) (groups[p.data.category] ??= []).push(p);
+const url = (p) => `${base}/${lang}/articles/${p.data.slug}/`;
+---
+<main class="wrap">
+  <h1>{t.h1}</h1>
+  <p class="intro">{t.intro}</p>
+
+  {top.length > 0 && (
+    <section>
+      <h2>{t.top}</h2>
+      <div class="grid">
+        {top.map((p) => (
+          <StartCard href={url(p)} title={p.data.title} description={p.data.description} cover={p.data.cover} rank={p.data.featuredRank} category={label(p.data.category)} more={t.more} />
+        ))}
+      </div>
+    </section>
+  )}
+
+  {Object.entries(groups).map(([cat, posts]) => (
+    <section>
+      <h2>{label(cat)}</h2>
+      <div class="grid">
+        {posts.sort((a, b) => +b.data.pubDate - +a.data.pubDate).slice(0, 4).map((p) => (
+          <StartCard href={url(p)} title={p.data.title} description={p.data.description} cover={p.data.cover} category={label(cat)} more={t.more} />
+        ))}
+      </div>
+    </section>
+  ))}
+</main>
+<style>
+  .wrap { max-width:1100px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:2.2rem; margin:0 0 8px; color:#101B33; }
+  .intro { color:#4a5568; margin:0 0 32px; }
+  section { margin-bottom:48px; }
+  h2 { color:#101B33; margin:0 0 16px; }
+  .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; }
+  @media (max-width:900px) { .grid { grid-template-columns:repeat(2, 1fr); } }
+  @media (max-width:560px) { .grid { grid-template-columns:1fr; } }
+</style>

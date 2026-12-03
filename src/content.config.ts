@@ -29,6 +29,8 @@ const articles = defineCollection({
     author: z.string().default('NeuralScope Editorial Team'),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(true),
+    cover: z.string().optional(),
+    featuredRank: z.number().int().min(1).max(12).optional(),
     cover: z.preprocess(
       (value) => (value === '' || value === null ? undefined : value),
       z.string().optional(),
