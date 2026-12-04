@@ -9,7 +9,7 @@ type: "guide"
 pubDate: 2026-12-01
 author: "Équipe éditoriale NeuralScope"
 tags: ["outils IA pour étudiants", "Perplexity Education", "IA gratuite pour les études", "IA et devoirs"]
-draft: false
+draft: true
 featured: false
 ---
 
