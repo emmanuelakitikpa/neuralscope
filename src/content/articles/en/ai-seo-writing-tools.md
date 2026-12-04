@@ -1,5 +1,5 @@
 ---
-title: "AI Tools for SEO Articles: What Works and What Google Actually Penalizes"
+title: "AI Tools for SEO Articles: What Works, What Google Penalizes"
 description: "Learn which AI SEO writing tools help research, optimize and measure articles—and what Google actually penalizes, with official prices and a safe workflow."
 lang: "en"
 slug: "ai-seo-writing-tools"

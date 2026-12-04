@@ -1,5 +1,5 @@
 ---
-title: "Meilleurs outils vidéo avec avatar IA : HeyGen, Synthesia, Captions et D-ID"
+title: "Meilleurs outils vidéo avatar IA : HeyGen, Synthesia, D-ID"
 description: "Comparez HeyGen, Synthesia, Captions et D-ID pour créer des vidéos avec avatar IA : tarifs officiels, limites gratuites et outil adapté à votre workflow."
 lang: "fr"
 slug: "meilleurs-outils-video-avatar-ia"

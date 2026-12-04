@@ -1,5 +1,5 @@
 ---
-title: "Best AI Avatar Video Tools: HeyGen, Synthesia, Captions and D-ID"
+title: "Best AI Avatar Video Tools: HeyGen, Synthesia, D-ID"
 description: "Compare HeyGen, Synthesia, Captions and D-ID for AI avatar videos. Check official prices, free-plan limits, key strengths and the right tool for your workflow."
 lang: "en"
 slug: "ai-avatar-video-tools"

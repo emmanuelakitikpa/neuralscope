@@ -1,5 +1,5 @@
 ---
-title: "Meilleurs générateurs de vidéo IA en 2026 : Veo, Dreamina et plus"
+title: "Meilleurs générateurs de vidéo IA 2026 : Veo, Dreamina"
 description: "Comparez Veo, Dreamina, Runway, Pika et Adobe Firefly en 2026 : prix, accès gratuit, crédits et conseils pour choisir un générateur vidéo adapté à vos besoins."
 lang: "fr"
 slug: "meilleurs-generateurs-video-ia"

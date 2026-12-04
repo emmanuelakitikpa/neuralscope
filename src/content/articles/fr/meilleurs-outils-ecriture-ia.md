@@ -1,5 +1,5 @@
 ---
-title: "Meilleurs outils d’écriture IA en 2026 : blogs, e-mails et livres"
+title: "Meilleurs outils d’écriture IA 2026 : blogs, e-mails, livres"
 description: "Comparez les outils d’écriture IA pour blogs, e-mails et livres : tarifs officiels, offres gratuites et pistes pour rédiger, réviser ou écrire de la fiction."
 lang: "fr"
 slug: "meilleurs-outils-ecriture-ia"

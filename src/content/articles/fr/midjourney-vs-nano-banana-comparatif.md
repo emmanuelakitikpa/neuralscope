@@ -1,5 +1,5 @@
 ---
-title: "Midjourney ou Nano Banana : quel générateur d’images IA choisir ?"
+title: "Midjourney ou Nano Banana : quel générateur d’images IA ?"
 description: "Comparez Midjourney et Nano Banana de Google : création, retouche, confidentialité, prix et conseils pratiques pour choisir."
 lang: "fr"
 slug: "midjourney-vs-nano-banana-comparatif"

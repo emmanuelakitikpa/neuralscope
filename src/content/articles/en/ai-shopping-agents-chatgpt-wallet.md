@@ -1,5 +1,5 @@
 ---
-title: "AI Shopping Agents: How ChatGPT Wallet and Similar Tools Work"
+title: "AI Shopping Agents: How ChatGPT Wallet and Others Work"
 description: "Learn how ChatGPT Wallet and AI shopping agents compare products, Google UCP checkout, buyer approval and merchant responsibilities, and shop safely online."
 lang: "en"
 slug: "ai-shopping-agents-chatgpt-wallet"

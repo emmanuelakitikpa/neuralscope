@@ -1,5 +1,5 @@
 ---
-title: "n8n pour débutants : automatiser des tâches avec l’IA gratuitement"
+title: "n8n pour débutants : automatiser avec l’IA gratuitement"
 description: "Créez un workflow IA simple avec n8n, testez l’édition Community gratuite et un modèle local, puis comprenez les frais d’hébergement, d’API et de cloud."
 lang: "fr"
 slug: "n8n-automatisation-ia-debutant"

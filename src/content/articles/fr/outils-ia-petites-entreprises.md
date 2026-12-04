@@ -1,5 +1,5 @@
 ---
-title: "Outils IA pour petite entreprise : par où commencer avec un petit budget"
+title: "Outils IA pour petite entreprise : démarrer à petit budget"
 description: "Guide pratique pour adopter l’IA dans une petite entreprise : outils gratuits, exemples, coûts, confidentialité et automatisations prudentes, sans suréquiper."
 lang: "fr"
 slug: "outils-ia-petites-entreprises"

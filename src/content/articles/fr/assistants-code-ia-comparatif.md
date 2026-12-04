@@ -1,5 +1,5 @@
 ---
-title: "Assistants de code IA comparés : Claude Code, Codex, Cursor et options gratuites"
+title: "Assistants de code IA comparés : Claude Code, Codex, Cursor"
 description: "Comparez Claude Code, Codex, Cursor, GitHub Copilot et les offres gratuites selon les fonctions, les tarifs et les usages réels."
 lang: "fr"
 slug: "assistants-code-ia-comparatif"

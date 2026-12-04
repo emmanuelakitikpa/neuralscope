@@ -19,7 +19,9 @@ interface Props {
 const { lang, title, description, pageKey, canonicalUrl, alternates, ogType, altUrl, ogImage } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === 'en' ? 'fr' : 'en';
-const fullTitle = title ? `${title} | ${t.siteName}` : `${t.siteName} | ${t.tagline}`;
+const brandedTitle = title ? `${title} | ${t.siteName}` : '';
+// Google coupe les titres au-dela de ~60 caracteres : on n'ajoute le nom du site que s'il tient
+const fullTitle = title ? (brandedTitle.length <= 60 ? brandedTitle : title) : `${t.siteName} | ${t.tagline}`;
 const desc = description ?? t.metaDescription;
 const canonical = canonicalUrl ?? pageAbs(lang, pageKey);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');

@@ -1,5 +1,5 @@
 ---
-title: "Comment créer des vidéos IA quand on débute : guide pas à pas"
+title: "Comment créer des vidéos IA quand on débute : pas à pas"
 description: "Apprenez à créer une vidéo avec l’IA : préparez le script, rédigez vos prompts, générez puis montez les plans, et vérifiez les prix avant publication."
 lang: "fr"
 slug: "comment-creer-des-videos-ia-debutant"

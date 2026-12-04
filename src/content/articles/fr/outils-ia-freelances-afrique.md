@@ -1,5 +1,5 @@
 ---
-title: "Meilleurs outils IA pour freelances en Afrique francophone en 2026"
+title: "Outils IA pour freelances en Afrique francophone en 2026"
 description: "Comparez les outils IA utiles aux freelances d’Afrique francophone : rédaction, design, recherche, organisation et travail client, tarifs vérifiés."
 lang: "fr"
 slug: "outils-ia-freelances-afrique"

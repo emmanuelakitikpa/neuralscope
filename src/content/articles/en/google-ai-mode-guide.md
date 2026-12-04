@@ -1,5 +1,5 @@
 ---
-title: "Google AI Mode Explained: Access, Models, Cost and How to Use It"
+title: "Google AI Mode Explained: Access, Cost and How to Use It"
 description: "Learn how Google AI Mode works, how it differs from AI Overviews, where to access it, what it costs, and how to verify answers using source links and context."
 lang: "en"
 slug: "google-ai-mode-guide"

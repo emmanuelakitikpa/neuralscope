@@ -1,5 +1,5 @@
 ---
-title: "Avis et Test ChatGPT 2026 : toujours le meilleur assistant IA ?"
+title: "Avis et Test ChatGPT 2026 : toujours le meilleur ?"
 description: "Notre test complet de ChatGPT en 2026 : fonctionnalités, prix, avantages et inconvénients. Est-il toujours le meilleur assistant IA pour vos besoins ?"
 lang: "fr"
 slug: "test-chatgpt-2026"

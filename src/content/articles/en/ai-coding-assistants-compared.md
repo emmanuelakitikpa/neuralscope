@@ -1,5 +1,5 @@
 ---
-title: "AI Coding Assistants Compared: Claude Code, Codex, Cursor and Free Options"
+title: "AI Coding Assistants Compared: Claude Code, Codex, Cursor"
 description: "Compare Claude Code, Codex, Cursor, GitHub Copilot and free AI coding tools by features, price and real development workflows."
 lang: "en"
 slug: "ai-coding-assistants-compared"

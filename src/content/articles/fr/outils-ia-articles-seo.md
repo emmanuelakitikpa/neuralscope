@@ -1,5 +1,5 @@
 ---
-title: "Outils IA pour articles SEO : ce qui fonctionne et ce qui est pénalisé"
+title: "Outils IA et SEO : ce qui marche, ce que Google pénalise"
 description: "Découvrez les outils IA utiles au SEO, leurs tarifs et les risques réels selon Google : qualité, pages à grande échelle, vérification et méthode de rédaction."
 lang: "fr"
 slug: "outils-ia-articles-seo"

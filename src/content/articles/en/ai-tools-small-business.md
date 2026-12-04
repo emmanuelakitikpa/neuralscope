@@ -1,5 +1,5 @@
 ---
-title: "AI Tools for Small Businesses: What to Start With on a Tiny Budget"
+title: "AI Tools for Small Businesses: Where to Start on a Budget"
 description: "A practical guide to AI for small businesses on a tiny budget: free tools, workflows, cost checks, customer replies, privacy and careful automation today."
 lang: "en"
 slug: "ai-tools-small-business"

@@ -1,5 +1,5 @@
 ---
-title: "Publier régulièrement : créer un workflow de contenu avec l’IA"
+title: "Publier régulièrement : un workflow de contenu avec l’IA"
 description: "Mettez en place un workflow éditorial hebdomadaire avec l’IA : planifiez vos idées, déclinez un contenu en plusieurs posts, relisez et programmez un rythme réaliste."
 lang: "fr"
 slug: "publier-regulierement-workflow-ia"

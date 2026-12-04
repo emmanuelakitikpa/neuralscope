@@ -1,5 +1,5 @@
 ---
-title: "Meilleurs générateurs d’images IA en 2026 : gratuits et payants"
+title: "Meilleurs générateurs d’images IA 2026 : gratuits et payants"
 description: "Comparez ChatGPT, Gemini, Midjourney et Ideogram pour créer des images IA en 2026 : fonctions, prix, accès gratuit et conseils pour choisir."
 lang: "fr"
 slug: "meilleurs-generateurs-images-ia"

@@ -1,5 +1,5 @@
 ---
-title: "Meilleurs outils IA pour étudiants en 2026 : gratuits et payants"
+title: "Meilleurs outils IA étudiants 2026 : gratuits et payants"
 description: "Comparez les meilleurs outils IA pour étudiants en 2026 : recherche, cours, rédaction, entraînement et organisation, avec prix vérifiés et prompts utiles."
 lang: "fr"
 slug: "outils-ia-pour-etudiants"
