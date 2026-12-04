@@ -40,6 +40,8 @@ const isLive = !clientId.includes('XXXXXXXXXXXXXXXX');
     min-height: 100px;
     max-width: 100%;
   }
+  /* Tant qu'AdSense n'est pas actif, on n'affiche pas de boîte vide aux lecteurs */
+  .ad-slot:has(.ad-placeholder) { display: none; }
   .ad-placeholder {
     min-height: 100px;
     background: #f8f9fc;

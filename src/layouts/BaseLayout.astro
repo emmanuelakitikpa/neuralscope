@@ -9,14 +9,18 @@ interface Props {
   title?: string;
   description?: string;
   pageKey?: string;
+  canonicalUrl?: string;
+  alternates?: { hreflang: string; href: string }[];
+  ogType?: string;
+  altUrl?: string;
 }
 
-const { lang, title, description, pageKey } = Astro.props;
+const { lang, title, description, pageKey, canonicalUrl, alternates, ogType, altUrl } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === 'en' ? 'fr' : 'en';
 const fullTitle = title ? `${title} | ${t.siteName}` : `${t.siteName} | ${t.tagline}`;
 const desc = description ?? t.metaDescription;
-const canonical = pageAbs(lang, pageKey);
+const canonical = canonicalUrl ?? pageAbs(lang, pageKey);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const legalLabels = ui[lang].pagesText;
 const year = new Date().getFullYear();
@@ -31,10 +35,16 @@ const isArticle = /\/articles\/[^/]+/.test(Astro.url.pathname);
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={pageAbs('en', pageKey)} />
-    <link rel="alternate" hreflang="fr" href={pageAbs('fr', pageKey)} />
-    <link rel="alternate" hreflang="x-default" href={pageAbs('en', pageKey)} />
-    <meta property="og:type" content="website" />
+    {alternates ? (
+      alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)
+    ) : (
+      <>
+        <link rel="alternate" hreflang="en" href={pageAbs('en', pageKey)} />
+        <link rel="alternate" hreflang="fr" href={pageAbs('fr', pageKey)} />
+        <link rel="alternate" hreflang="x-default" href={pageAbs('en', pageKey)} />
+      </>
+    )}
+    <meta property="og:type" content={ogType ?? 'website'} />
     <meta property="og:site_name" content={t.siteName} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
@@ -81,6 +91,7 @@ const isArticle = /\/articles\/[^/]+/.test(Astro.url.pathname);
       });
     })();
   </script>
+  <slot name="head" />
   </head>
   <body>
     <header class="site-header">
@@ -92,7 +103,7 @@ const isArticle = /\/articles\/[^/]+/.test(Astro.url.pathname);
         <div class="lang-switch">
           <span aria-current="true">{lang.toUpperCase()}</span>
           <span class="sep">/</span>
-          <a href={pageUrl(other, pageKey)} hreflang={other} lang={other}>{other.toUpperCase()}</a>
+          <a href={altUrl ?? pageUrl(other, pageKey)} hreflang={other} lang={other}>{other.toUpperCase()}</a>
         </div>
       </div>
     </header>
@@ -124,7 +135,7 @@ const isArticle = /\/articles\/[^/]+/.test(Astro.url.pathname);
       </div>
       <div class="container copyright">© {year} {t.siteName}. {t.footer.rights}</div>
     </footer>
-    <CookieBanner />
+    <CookieBanner lang={lang} />
   </body>
 </html>
 
@@ -172,6 +183,8 @@ const isArticle = /\/articles\/[^/]+/.test(Astro.url.pathname);
 
   @media (max-width: 720px) {
     .footer-grid { grid-template-columns: 1fr; }
-    .nav { gap: 1rem; font-size: 0.95rem; }
+    .nav { gap: 1.1rem; font-size: 0.95rem; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; width: 100%; order: 3; padding-bottom: 0.15rem; scrollbar-width: none; }
+    .nav::-webkit-scrollbar { display: none; }
+    .header-inner { gap: 0.5rem 1rem; }
   }
 </style>

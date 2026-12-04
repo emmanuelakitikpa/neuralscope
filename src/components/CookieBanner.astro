@@ -2,6 +2,27 @@
 // Bannière de consentement RGPD pour NeuralScope
 // Stocke le choix dans localStorage : "accepted" | "rejected"
 // Dispatch un CustomEvent "cookie-consent" pour que les scripts réagissent
+interface Props {
+  lang?: 'en' | 'fr';
+}
+const { lang = 'fr' } = Astro.props;
+const txt = lang === 'en'
+  ? {
+      title: '🍪 Your privacy',
+      desc: 'We use cookies to measure our audience and show ads tailored to your interests. You can accept or refuse. Your choice is saved on this device.',
+      more: 'Learn more',
+      href: '/neuralscope/en/privacy-policy/',
+      reject: 'Refuse',
+      accept: 'Accept',
+    }
+  : {
+      title: '🍪 Votre vie privée',
+      desc: "Nous utilisons des cookies pour mesurer notre audience et afficher des publicités adaptées à vos centres d'intérêt. Vous pouvez accepter ou refuser. Votre choix sera conservé sur cet appareil.",
+      more: 'En savoir plus',
+      href: '/neuralscope/fr/politique-de-confidentialite/',
+      reject: 'Refuser',
+      accept: 'Accepter',
+    };
 ---
 
 <div
@@ -14,21 +35,19 @@
 >
   <div class="cookie-inner">
     <div class="cookie-text">
-      <h2 id="cookie-title">🍪 Votre vie privée</h2>
+      <h2 id="cookie-title">{txt.title}</h2>
       <p id="cookie-desc">
-        Nous utilisons des cookies pour mesurer notre audience et afficher des publicités adaptées à vos centres d''intérêt. Vous pouvez accepter ou refuser. Votre choix sera conservé sur cet appareil.
+        {txt.desc}
         <br>
-        <a href="/neuralscope/en/privacy-policy/" class="cookie-link">Learn more</a>
-        ·
-        <a href="/neuralscope/fr/politique-de-confidentialite/" class="cookie-link">En savoir plus</a>
+        <a href={txt.href} class="cookie-link">{txt.more}</a>
       </p>
     </div>
     <div class="cookie-actions">
       <button id="cookie-reject" class="cookie-btn cookie-btn-secondary" type="button">
-        Refuser
+        {txt.reject}
       </button>
       <button id="cookie-accept" class="cookie-btn cookie-btn-primary" type="button">
-        Accepter
+        {txt.accept}
       </button>
     </div>
   </div>
