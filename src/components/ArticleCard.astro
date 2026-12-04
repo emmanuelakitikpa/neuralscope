@@ -1,4 +1,5 @@
 ---
+// design-v2
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -9,10 +10,16 @@ const { article } = Astro.props;
 const { title, description, lang, slug, category, pubDate, cover } = article.data;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const articleUrl = `${base}/${lang}/articles/${slug}/`;
-const imagePath = cover ?? '/images/hero-bg.png';
-const imageUrl = /^https?:\/\//.test(imagePath) || imagePath.startsWith('//')
-  ? imagePath
-  : `${base}${imagePath.startsWith('/') ? imagePath : `/${imagePath}`}`;
+
+// Sans image de couverture : un visuel de categorie en CSS (aucun fichier a charger)
+const hasCover = Boolean(cover);
+const imagePath = cover ?? '';
+const imageUrl = !hasCover
+  ? ''
+  : /^https?:\/\//.test(imagePath) || imagePath.startsWith('//')
+    ? imagePath
+    : `${base}${imagePath.startsWith('/') ? imagePath : `/${imagePath}`}`;
+
 const dateLocale = lang === 'fr' ? 'fr-FR' : 'en-US';
 const categoryLabels: Record<string, Record<string, string>> = {
   'ai-tools': { fr: 'Outils IA', en: 'AI tools' },
@@ -21,14 +28,21 @@ const categoryLabels: Record<string, Record<string, string>> = {
   'ai-for-business': { fr: 'IA pour les entreprises', en: 'AI for business' },
   'ai-guides-news': { fr: 'Guides et actualités IA', en: 'AI guides & news' },
 };
+const categoryLabel = categoryLabels[category]?.[lang] ?? category;
 ---
 
 <article class="article-card">
   <a class="cover-link" href={articleUrl} tabindex="-1" aria-hidden="true">
-    <img class="cover" src={imageUrl} alt="" loading="lazy" />
+    {hasCover ? (
+      <img class="cover" src={imageUrl} alt="" loading="lazy" />
+    ) : (
+      <div class="cover cover-fallback" data-cat={category}>
+        <span>{categoryLabel}</span>
+      </div>
+    )}
   </a>
   <div class="content">
-    <p class="category">{categoryLabels[category][lang]}</p>
+    <p class="category">{categoryLabel}</p>
     <h2><a href={articleUrl}>{title}</a></h2>
     <p class="description">{description}</p>
     <time datetime={pubDate.toISOString()}>{pubDate.toLocaleDateString(dateLocale, { dateStyle: 'medium' })}</time>
@@ -52,6 +66,11 @@ const categoryLabels: Record<string, Record<string, string>> = {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
   }
 
+  .article-card:focus-within {
+    outline: 3px solid #2563c9;
+    outline-offset: 2px;
+  }
+
   .cover-link {
     display: block;
     overflow: hidden;
@@ -66,6 +85,22 @@ const categoryLabels: Record<string, Record<string, string>> = {
     object-fit: cover;
   }
 
+  .cover-fallback {
+    display: flex;
+    align-items: flex-end;
+    padding: 1rem 1.1rem;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.1rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    background: linear-gradient(135deg, #101b33 0%, #2563c9 100%);
+  }
+  .cover-fallback[data-cat="ai-automation"] { background: linear-gradient(135deg, #0b2b2a 0%, #0f766e 100%); }
+  .cover-fallback[data-cat="ai-content-creation"] { background: linear-gradient(135deg, #2a1240 0%, #7c3aed 100%); }
+  .cover-fallback[data-cat="ai-for-business"] { background: linear-gradient(135deg, #3a1f0a 0%, #b45309 100%); }
+  .cover-fallback[data-cat="ai-guides-news"] { background: linear-gradient(135deg, #14213d 0%, #475569 100%); }
+
   .content {
     display: flex;
     flex: 1;
@@ -76,7 +111,7 @@ const categoryLabels: Record<string, Record<string, string>> = {
 
   .category {
     margin: 0 0 0.65rem;
-    color: var(--blue);
+    color: #1f5fc4;
     font-size: 0.75rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -95,7 +130,7 @@ const categoryLabels: Record<string, Record<string, string>> = {
   }
 
   h2 a:hover {
-    color: var(--blue);
+    color: #1f5fc4;
   }
 
   .description {
@@ -124,5 +159,10 @@ const categoryLabels: Record<string, Record<string, string>> = {
     h2 {
       font-size: 1.15rem;
     }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .article-card { transition: none; }
+    .article-card:hover { transform: none; }
   }
 </style>
