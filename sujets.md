@@ -27,9 +27,9 @@ Liste prioritaire pour l'agent rédacteur. Prends toujours le premier sujet au s
 | 19 | fait | Productivity | best-ai-tools-students | Best AI tools for students in 2026 (many are free) | ai tools for students, perplexity education, free ai homework | outils IA pour étudiants, IA gratuite études, Perplexity étudiant |
 | 20 | fait | Productivity | best-ai-tools-freelancers-africa | Best AI tools for freelancers in francophone Africa | ai tools for freelancers, ai tools africa, make money with ai | outils IA freelances Afrique, gagner de l'argent avec l'IA, IA Bénin |
 | 21 | fait | Chatbots & Assistants | ai-coding-assistants-compared | AI coding assistants compared: Claude Code, Codex, Cursor and free options | best ai coding assistant, claude code vs cursor, free ai coding | meilleur assistant de code IA, claude code vs cursor, IA code gratuite |
-| 22 | à faire | Productivity | best-ai-note-taking-tools | Best AI note-taking and meeting tools | ai note taker, ai meeting assistant, notion ai | prise de notes IA, assistant de réunion IA, notion ia |
-| 23 | à faire | Business & Automation | ai-tools-small-business | AI tools for small businesses: what to start with on a tiny budget | ai for small business, cheap ai tools, ai customer service | IA pour petite entreprise, outils IA pas chers, service client IA |
-| 24 | à faire | Chatbots & Assistants | grok-review | Grok Review: is Elon Musk's AI worth using? | grok review, grok vs chatgpt, grok pricing | avis grok, grok vs chatgpt, prix grok |
+| 22 | fait | Productivity | ai-meeting-notes-guide (EN) / prendre-notes-reunion-ia (FR) | Best AI note-taking and meeting tools | ai note taker, ai meeting assistant, notion ai | prise de notes IA, assistant de réunion IA, notion ia |
+| 23 | fait | Business & Automation | ai-tools-small-business (EN) / outils-ia-petites-entreprises (FR) | AI tools for small businesses: what to start with on a tiny budget | ai for small business, cheap ai tools, ai customer service | IA pour petite entreprise, outils IA pas chers, service client IA |
+| 24 | fait | Chatbots & Assistants | grok-review (EN) / avis-grok (FR) | Grok Review: is Elon Musk's AI worth using? | grok review, grok vs chatgpt, grok pricing | avis grok, grok vs chatgpt, prix grok |
 | 25 | à faire | Chatbots & Assistants | ai-subscriptions-worth-it | Is it worth paying for AI? A cost guide for 2026 | is chatgpt plus worth it, ai subscription cost, cheapest ai plan | abonnement IA vaut-il le coup, prix ChatGPT Plus, IA pas chère |
 
 ## Règles pour l'agent

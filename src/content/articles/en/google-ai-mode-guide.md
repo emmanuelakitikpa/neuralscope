@@ -91,7 +91,7 @@ Google’s current help page describes **Gemini 4 Hydrogen** for general assista
 
 AI Mode history can help you resume earlier searches. Google says you can still use AI Mode if Search history is disabled, but you will not be able to pick up where you left off. Personalization is available to users aged 18 or older when Search history and personalized recommendations are enabled. It can also use Google content apps if you choose to connect them. Review your Search and personalization settings before using history-based features or uploading sensitive files.
 
-For a broader look at Google’s AI assistant, see our [Gemini 2026 review](/neuralscope/en/articles/gemini-2026/).
+For a broader look at Google’s AI assistant, see our [Gemini 2026 review](/neuralscope/en/articles/gemini-review-2026/).
 
 ## Common Mistakes to Avoid
 
