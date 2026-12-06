@@ -1,60 +1,79 @@
-# Astro Starter Kit: Basics
+# NeuralScope
 
-```sh
-npm create astro@latest -- --template basics
+> An independent, bilingual (English / French) media on AI tools: reviews, comparisons, guides and practical methods to get better results from AI.
+
+**Live site:** https://emmanuelakitikpa.github.io/neuralscope
+
+## Why NeuralScope
+
+Many people get weak results from AI because they lack clear, practical examples of how to use it in their own field. NeuralScope closes that gap. It helps individuals, entrepreneurs, content creators and professionals understand AI, pick the right tools and learn to use them concretely.
+
+## What it does
+
+- Publishes **reviews, comparisons and step-by-step guides** on AI tools, in English and French (each topic gets an EN and an FR article).
+- Covers topics such as chatbots and assistants, image and video generation, productivity, business automation and AI writing tools.
+- Includes **full-text search** across the site, **RSS feeds** for each language, a **sitemap**, and a cookie consent script.
+- Ships a browser-based **editor** (`/admin`) to write and publish articles without touching the code.
+- Is run with a written editorial plan: see [`STRATEGY.md`](./STRATEGY.md) (categories, SEO approach, monetization hypotheses) and [`sujets.md`](./sujets.md) (the prioritized list of article topics).
+
+## Tech stack
+
+- [Astro](https://astro.build) with built-in i18n (`/en/...` and `/fr/...`)
+- [Pagefind](https://pagefind.app) for static search
+- Markdown content collections for articles (`src/content/articles/en` and `fr`)
+- SVG illustrations for articles and AI tool logos
+- Hosted on GitHub Pages
+
+## Getting started
+
+Requires Node.js (see the `engines` field in `package.json`).
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/emmanuelakitikpa/neuralscope.git
+cd neuralscope
+
+# 2. Install dependencies
+npm install
+
+# 3. Run the development server
+npm run dev
 ```
 
-<!-- ASTRO:REMOVE:START -->
+Then open http://localhost:4321/neuralscope/.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/astro/tree/latest/examples/basics)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/astro/tree/latest/examples/basics)
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/withastro/astro?devcontainer_path=.devcontainer/basics/devcontainer.json)
+| Command           | Action                                              |
+| :---------------- | :-------------------------------------------------- |
+| `npm run dev`     | Start the local dev server                          |
+| `npm run build`   | Build the site to `./dist/` and index it for search |
+| `npm run preview` | Preview the production build locally                |
 
-<!-- ASTRO:REMOVE:END -->
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-<!-- ASTRO:REMOVE:START -->
-
-![just-the-basics](https://github.com/withastro/astro/assets/2244813/a0a5533c-a856-4198-8470-2d67b1d7c554)
-
-<!-- ASTRO:REMOVE:END -->
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
+## Project structure
 
 ```text
 /
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+├── public/            # static files, images, article illustrations, /admin editor
+├── src/
+│   ├── components/    # reusable UI (article cards, table of contents, affiliate links)
+│   ├── content/       # articles in English and French
+│   ├── i18n/          # translations of the interface
+│   ├── layouts/       # page layouts
+│   ├── pages/         # routes: /en and /fr
+│   └── scripts/       # client scripts (cookie consent)
+├── STRATEGY.md        # editorial and monetization strategy
+└── sujets.md          # prioritized article topics
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Adding an article
 
-## 🧞 Commands
+Create a Markdown file with the same slug in `src/content/articles/en/` and `src/content/articles/fr/`, with the required frontmatter (title, category, etc.), or use the `/admin` editor.
 
-All commands are run from the root of the project, from a terminal:
+## Project status
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Live and growing. New articles are published regularly, and this project is built in public.
 
-## 👀 Want to learn more?
+## Author
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+**Emmanuel Akitikpa**, physics and chemistry student building AI systems.
+
+[GitHub](https://github.com/emmanuelakitikpa) · [X](https://x.com/EAkitikpa) · [Substack](https://substack.com/@emmanuelakitikpa)
