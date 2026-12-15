@@ -64,7 +64,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={desc} />
     <meta name="twitter:image" content={ogImageUrl} />
-    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <link rel="icon" type="image/png" href={`${base}/logo.png`} />
     <link rel="alternate" type="application/rss+xml" title="NeuralScope EN" href={`${base}/en/rss.xml`} />
     <link rel="alternate" type="application/rss+xml" title="NeuralScope FR" href={`${base}/fr/rss.xml`} />
   
@@ -109,7 +109,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" translate="no" href={pageUrl(lang)}>Neural<span>Scope</span></a>
+        <a class="logo" translate="no" href={pageUrl(lang)}><img src={`${base}/logo.png`} alt="" width="32" height="32" style="vertical-align:middle;margin-right:8px;border-radius:6px" />Neural<span>Scope</span></a>
         <nav class="nav" aria-label="Main">
           {navKeys.map((k) => <a href={pageUrl(lang, k)}>{t.nav[k]}</a>)}
         </nav>
@@ -130,7 +130,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <a class="logo" translate="no" href={pageUrl(lang)}>Neural<span>Scope</span></a>
+          <a class="logo" translate="no" href={pageUrl(lang)}><img src={`${base}/logo.png`} alt="" width="32" height="32" style="vertical-align:middle;margin-right:8px;border-radius:6px" />Neural<span>Scope</span></a>
           <p class="muted">{t.footer.about}</p>
         </div>
         <div>
