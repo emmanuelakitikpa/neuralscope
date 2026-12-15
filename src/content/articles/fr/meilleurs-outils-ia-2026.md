@@ -131,7 +131,7 @@ Développé par Anthropic, [Claude](https://claude.ai) s'est imposé comme le me
 
 ![Interface de Make](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Make_logo.svg/512px-Make_logo.svg.png)
 
-[Make](https://make.com) (anciennement Integromat) est l'alternative à Zapier. Il propose une interface visuelle sous forme de diagrammes pour créer des scénarios d'automatisation complexes.
+[Make](https://www.make.com/en/register?pc=neuralscope) (anciennement Integromat) est l'alternative à Zapier. Il propose une interface visuelle sous forme de diagrammes pour créer des scénarios d'automatisation complexes.
 
 **Ce que l'on aime :** La puissance de l'outil et son prix très compétitif (dès 9$/mois).
 **Ce qu'il faut améliorer :** La courbe d'apprentissage est un peu plus raide que celle de Zapier.

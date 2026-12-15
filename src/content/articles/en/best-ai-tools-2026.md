@@ -111,7 +111,7 @@ Developed by Anthropic, [Claude](https://claude.ai) has established itself as th
 
 ## 10. Make: Visual Automation
 
-[Make](https://make.com) (formerly Integromat) is the alternative to Zapier. It offers a visual diagram interface to create complex automation scenarios.
+[Make](https://www.make.com/en/register?pc=neuralscope) (formerly Integromat) is the alternative to Zapier. It offers a visual diagram interface to create complex automation scenarios.
 
 **What we like:** The power of the tool and its very competitive price (from $9/month).
 **What could be improved:** The learning curve is a bit steeper than Zapier's.
