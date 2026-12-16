@@ -84,4 +84,88 @@ If you write in French but sometimes run your texts through an English-first det
 - Even a small error rate hits **a lot of people**.
 - People who write **clean, simple text**, or in a learned language, are more exposed.
 
-In the next part, we take action: what to do, step by step, as soon as you receive the accusation.
+## The 6 Steps When You Are Wrongly Accused
+
+Did you just receive the accusation? Follow these steps in order. Each one is simple.
+
+### Step 1: Do Not Answer Right Away
+
+Your heart is racing. You are angry or sad. That is normal. But a message written in anger can be used against you. Wait a little, drink some water, then come back.
+
+Remember the rule from the first part: a detector score is a probability, not proof.
+
+### Step 2: Ask for the Accusation in Writing
+
+Ask the person accusing you to send, in writing:
+
+- what you are accused of, with the detector report;
+- the evidence used against you;
+- the deadline to reply.
+
+This is advice from GPTZero, a maker of AI detectors: get the accusation, the evidence and the response deadline in writing. A written trail protects both sides and avoids "we misunderstood each other."
+
+Also check your school's rules or your client's contract. They decide how the case runs.
+
+### Step 3: Gather Your Proof
+
+Your best proof is **how you wrote**. A human text grows little by little. Here is what you can show:
+
+- your **notes** and your **outline**;
+- your **drafts**;
+- the document's **version history**;
+- the **sources** you read, with your annotations.
+
+Sort everything by date, and add one short sentence to explain what each item shows.
+
+**Version history is your superpower.** It shows dates, times and changes that appear gradually. In Google Docs, you can find it in the File menu, then Version history. In Word, version history only works for files saved on OneDrive or SharePoint.
+
+Take 2 to 5 clear screenshots, with the dates easy to read.
+
+### Step 4: What If You Have Almost No Traces?
+
+Not everyone writes in Google Docs from start to finish. Maybe you wrote on paper, in a Notes app, or across several devices. It is not the end of the world.
+
+One detector maker says it plainly: an incomplete history does not prove AI was used. You can still show:
+
+- your research notes and saved sources;
+- a photo of your paper draft;
+- older texts you wrote, so people can compare your style;
+- and above all, your ability to **explain your text out loud**.
+
+That last proof is very strong. If you understand your argument and can defend it without reading, it counts a lot.
+
+### Step 5: Write a Calm Message
+
+Stay polite and clear. Say what you did, offer your proof, and suggest a talk. Here is a template to adapt:
+
+> Hello [Name],
+>
+> I received your message about my work "[title]", flagged by an AI detector. I want to state that I wrote this text myself.
+>
+> I can show you the document's version history, my notes, my drafts and my sources. I am also available to explain my work in person.
+>
+> Could you send me the full detector report and the deadline to reply? Thank you for hearing me out.
+>
+> [Your name]
+
+This message does not say "you are wrong." It says "here is how I can show my good faith." That works much better.
+
+**A word on honesty.** If you used AI for a small part (fixing spelling, finding ideas), say so openly and check what the rules allow. A lie found out later does far more damage than help that was clearly explained.
+
+### Step 6: Ask for a Second Opinion, Then Appeal If It Is Serious
+
+If the answer does not satisfy you, ask for a second person to review your file: another teacher, a program head or an ombudsperson. If a lot is at stake (final grade, scholarship, enrollment), make a **written appeal** with all your proof.
+
+You have the right to defend yourself. A person accused should be able to answer the accusation, see the evidence used against them and present their own.
+
+Be careful: it does not always go well. One student said on Reddit that their university would not look at months of Google Docs history and relied only on the detector report. That is their account, not a verified fact. But it shows why you should **keep everything, date everything and write everything down**.
+
+## Key Takeaways from Part 2
+
+- Do not reply in anger, and ask for the accusation **in writing**.
+- Your **version history**, drafts and notes are your best proof.
+- Few traces? Show your notes and sources, and **explain your text out loud**.
+- Write a **calm, polite message**, like the template above.
+- Ask for a **second opinion**, then a written appeal if the stakes are high.
+
+In the next part, we look at the other side: how to write and work so your texts are not flagged by mistake, and which tools to use (or avoid).

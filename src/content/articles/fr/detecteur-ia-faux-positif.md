@@ -89,4 +89,88 @@ Si tu écris en français et que tes textes passent parfois dans un détecteur a
 - Même un petit taux d'erreur touche **beaucoup de personnes**.
 - Les écrivains qui **écrivent proprement et simplement**, ou dans une langue apprise, sont plus exposés.
 
-Dans la prochaine partie, on passe à l'action : quoi faire, étape par étape, dès que tu reçois l'accusation.
+## Les 6 étapes quand on t'accuse à tort
+
+Tu viens de recevoir l'accusation ? Suis ces étapes dans l'ordre. Chacune est simple.
+
+### Étape 1 : ne réponds pas tout de suite
+
+Ton cœur bat vite. Tu es en colère ou triste. C'est normal. Mais un message écrit sous le coup de la colère peut se retourner contre toi. Attends un peu, bois un verre d'eau, puis reviens.
+
+Rappelle-toi la règle de la première partie : un score de détecteur est une probabilité, pas une preuve.
+
+### Étape 2 : demande l'accusation par écrit
+
+Demande à la personne qui t'accuse de t'envoyer, par écrit :
+
+- ce qu'on te reproche, avec le rapport du détecteur ;
+- les preuves utilisées contre toi ;
+- la date limite pour répondre.
+
+C'est un conseil donné par GPTZero, un éditeur de détecteur d'IA : tout mettre par écrit, avec le délai de réponse. Un échange écrit protège les deux côtés et évite les « on s'est mal compris ».
+
+Regarde aussi le règlement de ton école ou le contrat de ton client. C'est lui qui décide comment l'affaire se passe.
+
+### Étape 3 : rassemble tes preuves
+
+Ta meilleure preuve, c'est **la façon dont tu as écrit**. Un texte écrit par une personne se construit petit à petit. Voici ce que tu peux montrer :
+
+- tes **notes** et ton **plan** ;
+- tes **brouillons** ;
+- l'**historique des versions** du document ;
+- les **sources** que tu as lues, avec tes annotations.
+
+Classe tout par date, et écris une petite phrase pour expliquer ce que chaque pièce montre.
+
+**L'historique des versions, c'est ton super-pouvoir.** Il montre des dates, des heures et des changements qui arrivent peu à peu. Dans Google Docs, tu peux le trouver par le menu Fichier, puis Historique des versions. Dans Word, l'historique des versions ne marche que pour les fichiers enregistrés sur OneDrive ou SharePoint.
+
+Pense à faire 2 à 5 captures d'écran claires, avec les dates bien visibles.
+
+### Étape 4 : et si tu n'as presque pas de traces ?
+
+Tout le monde n'écrit pas dans Google Docs du début à la fin. Tu as peut-être écrit sur papier, dans l'application Notes ou sur plusieurs appareils. Ce n'est pas la fin du monde.
+
+Un éditeur de détecteur le dit lui-même : un historique incomplet ne prouve pas qu'une IA a été utilisée. Tu peux alors montrer :
+
+- tes notes de recherche et tes sources enregistrées ;
+- une photo de ton brouillon sur papier ;
+- d'anciens textes à toi, pour comparer ton style ;
+- et surtout, ta capacité à **expliquer ton texte à voix haute**.
+
+Cette dernière preuve est très forte. Si tu comprends ton argument et que tu peux le défendre sans lire, ça compte beaucoup.
+
+### Étape 5 : écris un message calme
+
+Reste poli et clair. Dis ce que tu as fait, offre tes preuves, et propose une discussion. Voici un modèle à adapter :
+
+> Bonjour [Nom],
+>
+> J'ai bien reçu votre message au sujet de mon travail « [titre] », signalé par un détecteur d'IA. Je tiens à dire que j'ai écrit ce texte moi-même.
+>
+> Je peux vous montrer l'historique des versions du document, mes notes, mes brouillons et mes sources. Je suis aussi disponible pour vous expliquer mon travail à l'oral.
+>
+> Pourriez-vous me communiquer le rapport complet du détecteur et la date limite pour répondre ? Merci de votre écoute.
+>
+> [Ton nom]
+
+Ce message ne dit pas « vous avez tort ». Il dit « voici comment je peux vous prouver ma bonne foi ». C'est beaucoup plus efficace.
+
+**Un mot sur l'honnêteté.** Si tu as utilisé une IA pour une petite partie (corriger des fautes, trouver des idées), dis-le franchement et vérifie ce que le règlement autorise. Un mensonge découvert plus tard fait bien plus de dégâts qu'une aide bien expliquée.
+
+### Étape 6 : demande un second avis, puis un appel si c'est grave
+
+Si la réponse ne te convient pas, demande qu'une deuxième personne relise ton dossier : un autre professeur, un responsable de filière ou un médiateur. Si l'enjeu est gros (note finale, bourse, inscription), fais un **appel écrit** avec toutes tes preuves.
+
+Tu as le droit de te défendre. Une personne accusée devrait pouvoir répondre à l'accusation, voir les preuves utilisées contre elle et présenter les siennes.
+
+Attention : ça ne se passe pas toujours bien. Un étudiant a raconté sur Reddit que son université ne voulait pas regarder son historique Google Docs de plusieurs mois et s'appuyait seulement sur le rapport du détecteur. C'est son récit, pas un fait vérifié. Mais il montre pourquoi il faut **tout garder, tout dater et tout écrire**.
+
+## À retenir de la Partie 2
+
+- Ne réponds pas à chaud, demande l'accusation **par écrit**.
+- Ton **historique des versions**, tes brouillons et tes notes sont tes meilleures preuves.
+- Peu de traces ? Montre tes notes, tes sources et **explique ton texte à l'oral**.
+- Écris un message **calme et poli**, avec un modèle comme celui ci-dessus.
+- Demande un **second avis**, puis un appel écrit si l'enjeu est grand.
+
+Dans la prochaine partie, on regarde l'autre côté : comment écrire et travailler pour que tes textes ne soient pas signalés à tort, et quels outils utiliser (ou éviter).
