@@ -168,4 +168,71 @@ Be careful: it does not always go well. One student said on Reddit that their un
 - Write a **calm, polite message**, like the template above.
 - Ask for a **second opinion**, then a written appeal if the stakes are high.
 
-In the next part, we look at the other side: how to write and work so your texts are not flagged by mistake, and which tools to use (or avoid).
+## How to Write to Avoid False Alarms
+
+The best thing is to never have to defend yourself. Here are simple habits. None of them is magic, but together they protect you well.
+
+### 1. Write in a Tool That Keeps History
+
+Write from the very start in Google Docs, or in Word with a file saved on OneDrive. That way every change keeps its date. Also keep your notes, your outline and your drafts, even the messiest ones. The more traces you have, the easier your defense.
+
+### 2. Add Your Personal Touch
+
+An AI does not know your class, your city or your experience. You do. Add:
+
+- a real example or a short story;
+- a precise point from class or from your work;
+- your own opinion, in your own words.
+
+This makes your text livelier, more human, and harder to confuse with machine text.
+
+### 3. Vary Your Rhythm
+
+Mix short sentences with a few longer ones. Avoid repeating the same sentence shape or the same words. A professional proofreader suggests looking for another word when you repeat yourself, without overdoing it. Your texts will also be nicer to read.
+
+### 4. Cite Your Sources
+
+When you rely on a book, an article or a lesson, say so clearly. It shows your research work and serves as extra proof.
+
+### 5. Do Not Write Worse on Purpose
+
+Some students are scared and leave mistakes in on purpose to look "human." One student even told NBC News he sometimes dumbs down his work to avoid another fight. The fear is understandable, but it is not a good solution: you lose quality and grades. Serious advice says the same thing: do not write worse on purpose, write better and more personally.
+
+### 6. Say Which Tools You Use
+
+A spell checker is one thing. A tool that rephrases all your sentences is another. Rephrasing changes your style and can raise a detector's score. One detector maker advises being open about the tools you use and saving your original versions. Do the same: note what you use and keep your text from before the corrections.
+
+## "Humanizer" Tools: A Bad Idea
+
+You may have seen ads for tools that "make text human" and promise to pass detectors. These are "humanizer" tools.
+
+### What They Do
+
+Researchers explain that these tools rewrite AI-generated text to fool detectors. They are mostly marketed at students. Some add variety to sentence length, swap words, and sometimes add small mistakes. Others simulate typing, to imitate a real person at a keyboard.
+
+### Why We Advise Against Them
+
+- **The text often gets worse.** A Tom's Guide writer tested several humanizers and found the writing sounded even more like AI filler than before. The advice was to simply write it yourself.
+- **The race never ends.** Turnitin and GPTZero say they have upgraded their tools to catch text that went through a humanizer. What works today can fail tomorrow.
+- **It can make you look guilty.** If you wrote your text yourself, you do not need these tools. And if someone finds out you used one, it can strengthen suspicion instead of calming it.
+- **Never fake your history.** Tools that "type" for you to imitate real writing are deception. If you are wrongly accused, your strength is the truth. Keep it.
+
+Students told the press they use these tools out of fear of being wrongly accused, even though they never use AI. The fear is understandable. But the right answer is to **prove your work**, not to disguise your text.
+
+## Which Detectors Can You Trust?
+
+Short answer: **none of them, on their own.**
+
+- Never rely on the result of a single detector. They are not equally accurate, and independent analyses show mixed results.
+- Detector makers often announce very good numbers. For example, one tool claims a 0.5% false positive rate. Those are their own numbers, so treat them as sales promises more than proof.
+- A detector can serve as a **second opinion** or a test before you send your work. But a good score proves nothing either. Real proof is still your history, your notes and your ability to explain your text.
+
+## Key Takeaways from Part 3
+
+- Write in a tool with **history**, and keep your notes and drafts.
+- Add your **personal touch**, vary your rhythm, cite your sources.
+- Do **not** write badly on purpose.
+- Avoid **humanizers**: worse text, more suspicion, a race you cannot win.
+- Trust **no detector** on its own.
+
+In the last part, we wrap up: the 10-second summary, our advice for each profile (student, writer, freelancer), frequent questions and the official sources.

@@ -173,4 +173,71 @@ Attention : ça ne se passe pas toujours bien. Un étudiant a raconté sur Reddi
 - Écris un message **calme et poli**, avec un modèle comme celui ci-dessus.
 - Demande un **second avis**, puis un appel écrit si l'enjeu est grand.
 
-Dans la prochaine partie, on regarde l'autre côté : comment écrire et travailler pour que tes textes ne soient pas signalés à tort, et quels outils utiliser (ou éviter).
+## Comment écrire pour éviter les fausses alertes
+
+Le mieux, c'est de ne pas avoir à te défendre. Voici des habitudes simples. Aucune n'est magique, mais ensemble elles te protègent bien.
+
+### 1. Écris dans un outil qui garde l'historique
+
+Écris dès le début dans Google Docs, ou dans Word avec un fichier enregistré sur OneDrive. Ainsi, chaque changement garde sa date. Garde aussi tes notes, ton plan et tes brouillons, même les plus brouillons. Plus tu as de traces, plus ta défense est facile.
+
+### 2. Mets ta touche personnelle
+
+Une IA ne connaît pas ton cours, ta ville, ton expérience. Toi, si. Ajoute :
+
+- un exemple vécu ou une anecdote ;
+- un point précis vu en classe ou dans ton travail ;
+- ton avis, avec tes mots à toi.
+
+Ça rend ton texte plus vivant, plus humain, et plus difficile à confondre avec un texte de machine.
+
+### 3. Varie ton rythme
+
+Mélange des phrases courtes et des phrases un peu plus longues. Évite de répéter toujours la même forme de phrase ou les mêmes mots. Une relectrice professionnelle conseille de chercher un autre mot quand tu te répètes, mais sans en faire trop. Tes textes seront aussi plus agréables à lire.
+
+### 4. Cite tes sources
+
+Quand tu t'appuies sur un livre, un article ou un cours, dis-le clairement. Ça montre ton travail de recherche et ça sert de preuve en plus.
+
+### 5. Ne fais pas exprès d'écrire plus mal
+
+Certains étudiants ont peur et laissent volontairement des fautes pour avoir l'air « humains ». Un étudiant raconte même qu'il simplifie son travail à l'extrême pour éviter un nouveau conflit. On comprend la peur, mais ce n'est pas une bonne solution : tu perds en qualité et en note. Les conseils sérieux disent la même chose : n'écris pas moins bien exprès, écris mieux et de façon plus personnelle.
+
+### 6. Dis quels outils tu utilises
+
+Un correcteur d'orthographe, c'est une chose. Un outil qui reformule toutes tes phrases, c'en est une autre. Les reformulations changent le style et peuvent faire monter le score d'un détecteur. Un éditeur de détecteur conseille d'être transparent sur les outils utilisés et de garder les versions d'origine. Fais de même : note ce que tu utilises et garde ton texte avant correction.
+
+## Les outils « humanisateurs » : une mauvaise idée
+
+Tu as peut-être vu des publicités pour des outils qui « rendent le texte humain » et qui promettent de passer les détecteurs. Ce sont les outils « humanisateurs ».
+
+### Ce qu'ils font
+
+Des chercheurs expliquent que ces outils réécrivent un texte généré par IA pour tromper les détecteurs. Ils sont surtout vendus aux étudiants. Certains ajoutent de la variété dans la longueur des phrases, changent des mots, et parfois ajoutent de petites fautes. D'autres simulent la frappe au clavier, pour imiter une vraie personne qui tape.
+
+### Pourquoi on te conseille de les éviter
+
+- **Le texte devient souvent moins bon.** Un journaliste de Tom's Guide a testé plusieurs humanisateurs : selon lui, le texte sonnait encore plus « fabriqué » qu'avant. Son conseil était d'écrire soi-même.
+- **La course ne s'arrête pas.** Turnitin et GPTZero disent avoir amélioré leurs outils pour repérer les textes passés par un humanisateur. Ce qui marche aujourd'hui peut échouer demain.
+- **Ça peut te faire passer pour coupable.** Si tu as écrit ton texte toi-même, tu n'as pas besoin de ces outils. Et si on découvre que tu en as utilisé un, ça peut renforcer les soupçons au lieu de les calmer.
+- **Ne triche jamais avec ton historique.** Les outils qui « tapent » à ta place pour imiter une vraie écriture, c'est de la tromperie. Si tu es accusé à tort, ta force, c'est la vérité. Garde-la.
+
+Des étudiants ont raconté à la presse qu'ils utilisent ces outils par peur d'être accusés à tort, même sans jamais utiliser l'IA. On comprend la peur. Mais la bonne réponse, c'est de **prouver ton travail**, pas de masquer ton texte.
+
+## Quels détecteurs faut-il croire ?
+
+Une réponse courte : **aucun, tout seul.**
+
+- Ne te fie jamais au résultat d'un seul détecteur. Ils n'ont pas tous la même précision, et des analyses indépendantes montrent des résultats mitigés.
+- Les éditeurs annoncent souvent de très bons chiffres. Par exemple, un outil dit avoir un taux de fausses alertes de 0,5 %. Ce sont leurs propres chiffres, donc des promesses commerciales plus que des preuves.
+- Un détecteur peut te servir de **second avis** ou de test avant d'envoyer ton travail. Mais un bon score ne prouve rien non plus. La vraie preuve reste ton historique, tes notes et ta capacité à expliquer ton texte.
+
+## À retenir de la Partie 3
+
+- Écris dans un outil avec **historique**, et garde tes notes et brouillons.
+- Ajoute ta **touche personnelle**, varie ton rythme, cite tes sources.
+- Ne fais **pas exprès** de mal écrire.
+- Évite les **humanisateurs** : texte moins bon, risque de soupçon, course perdue d'avance.
+- Ne crois **aucun détecteur** tout seul.
+
+Dans la dernière partie, on conclut : le résumé en 10 secondes, nos conseils pour chaque profil (étudiant, rédacteur, freelance), les questions fréquentes et les sources officielles.
