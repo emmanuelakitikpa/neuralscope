@@ -75,7 +75,7 @@ Anyone can be flagged by mistake. But some people are flagged more than others. 
 
 Why? When you write in a language you learned later, you often pick simple words and very regular sentences to be sure you make no mistakes. The detector finds that "too smooth." It is a bit unfair: the more careful you are, the more suspicious you may look.
 
-If you write in French but sometimes run your texts through an English-first detector, be extra careful: these tools are mostly built for English.
+If you write in French, be extra careful: a detector's reliability can change from one language to another, and most of the studies cited here are about English.
 
 ## Key Takeaways
 
@@ -235,4 +235,66 @@ Short answer: **none of them, on their own.**
 - Avoid **humanizers**: worse text, more suspicion, a race you cannot win.
 - Trust **no detector** on its own.
 
-In the last part, we wrap up: the 10-second summary, our advice for each profile (student, writer, freelancer), frequent questions and the official sources.
+## In 10 Seconds
+
+- An AI detector **guesses**. Its score is a probability, not proof.
+- If you are wrongly accused: **breathe, ask for everything in writing, gather your proof, write a calm message, ask for a second opinion**.
+- Your best proof: **version history, drafts, notes, and your ability to explain your text out loud**.
+- To protect yourself: write in a tool with history, add your personal touch, cite your sources, say which tools you use.
+- Avoid **humanizers**, and **never** fake your history.
+
+## Our Advice by Profile
+
+### If You Are a Student
+
+Write your assignments in Google Docs (or Word on OneDrive) from the very first line. Keep your notes and sources. Read your school's AI policy: it says what is allowed. If you are unsure, ask your teacher before you hand in your work. To study with AI without taking risks, read our [AI tools for students](/neuralscope/en/articles/best-ai-tools-students/).
+
+### If You Are a Writer or Blogger
+
+Keep a copy of every version of your texts, with dates. If a client or a platform flags you by mistake, answer with the same calm message as in Part 2 and offer to show your drafts. Put into your texts what a machine cannot invent: your experience, your examples, your opinion.
+
+### If You Are a Freelancer
+
+Before you start a job, ask the client whether they use a detector and what use of AI they accept. Write it down in the contract or in a message. Deliver your work with the version history ready. A reassured client gets angry much less quickly. To choose your tools better, read [how to choose the right AI tool](/neuralscope/en/articles/how-to-choose-the-right-ai-tool/) and our [free AI chatbots](/neuralscope/en/articles/best-free-ai-chatbots/).
+
+## Frequently Asked Questions
+
+### Can a Detector Prove I Used AI?
+
+No. Its score is a probability. It can make someone ask questions, but it should never be the only proof. Even detector makers say so.
+
+### Can the Same Text Get a Different Score From Different Detectors?
+
+Yes, it can. Detectors are not equally accurate, and independent analyses show mixed results. That is why you should never rely on a single result.
+
+### What If I Used AI Just a Little?
+
+Be honest. Check what your school's or client's rules allow, and say clearly what you did (for example: fixing spelling). Keep your original text. Help that is clearly explained is always better than a lie found out later.
+
+### Should I Run My Work Through a Detector Before I Hand It In?
+
+You can, as a second opinion. But do not change your text just to please the detector. A good score proves nothing, and a bad score is not a verdict.
+
+### I Am Already Accused. Where Do I Start?
+
+Go back to Part 2: breathe, ask for the accusation in writing, gather your proof, send a calm message, then ask for a second opinion.
+
+## Conclusion
+
+An AI detector is a tool that guesses. Sometimes it guesses well. Sometimes it is wrong, and an honest person pays the price. You cannot stop every false positive. But you can make your truth easy to show: a history, drafts, notes, and your own voice to explain what you wrote.
+
+Remember one thing: **you do not have to prove you are not a machine with another piece of software. You have to show how you worked.**
+
+*Transparency note: we did not test these detectors ourselves. This guide summarizes public sources, listed below, and it is not a substitute for legal advice or your institution's rules. It contains no affiliate links.*
+
+## Sources and References
+
+- [Turnitin: the vendor's page on its false positive rate](https://turnitin.com/integrity-matters/integrity-matters-detail_14219)
+- [GPTZero: what to do if you are falsely accused](https://gptzero.me/news/falsely-accused-of-ai-cheating/)
+- [Texas A&M Writing Center: protecting against accusations of inappropriate AI use](https://writingcenter.tamu.edu/ai-support/protecting-against-accusations-of-inappropriate-ai-use)
+- [Originality.ai: human-written content flagged as AI, what to do next](https://help.originality.ai/en/article/human-written-content-flagged-as-ai-what-to-do-next-fa4sd3/)
+- [Masai School: what to do after a false positive (reports the Vanderbilt calculation)](https://www.masaischool.com/blog/ai-detector-false-positive-what-to-do/)
+- [EdSource, December 10, 2026: a student's account of a false accusation](https://edsource.org/2026/i-was-wrongfully-accused-of-using-ai-to-write-an-essay-and-my-grade-dropped-a-letter/771989)
+- [QuillBot: why AI detectors flag human writing](https://quillbot.com/blog/ai-writing-tools/why-ai-detectors-flag-human-writing/)
+- [Tom's Guide: a test of popular AI humanizers](https://www.tomsguide.com/au/ai/i-tested-popular-ai-humanizers-and-they-made-my-writing-much-worse)
+- [NBC News: students caught between detectors and humanizers](https://nbcnews.com/tech/internet/college-students-ai-cheating-detectors-humanizers-rcna253878)

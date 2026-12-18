@@ -80,7 +80,7 @@ Tout le monde peut être signalé à tort. Mais certains le sont plus que d'autr
 
 Pourquoi ? Quand on écrit dans une langue apprise, on utilise souvent des mots simples et des phrases bien régulières, pour être sûr de ne pas faire d'erreur. Le détecteur trouve ça « trop lisse ». C'est un peu injuste : plus tu fais attention, plus tu risques d'être soupçonné.
 
-Si tu écris en français et que tes textes passent parfois dans un détecteur anglais, fais encore plus attention : ces outils sont d'abord faits pour l'anglais.
+Si tu écris en français, sois encore plus prudent : la fiabilité d'un détecteur peut changer d'une langue à l'autre, et la plupart des études citées ici portent sur l'anglais.
 
 ## À retenir
 
@@ -240,4 +240,66 @@ Une réponse courte : **aucun, tout seul.**
 - Évite les **humanisateurs** : texte moins bon, risque de soupçon, course perdue d'avance.
 - Ne crois **aucun détecteur** tout seul.
 
-Dans la dernière partie, on conclut : le résumé en 10 secondes, nos conseils pour chaque profil (étudiant, rédacteur, freelance), les questions fréquentes et les sources officielles.
+## En 10 secondes
+
+- Un détecteur d'IA **devine**. Son score est une probabilité, pas une preuve.
+- Si on t'accuse à tort : **respire, demande tout par écrit, rassemble tes preuves, écris un message calme, demande un second avis**.
+- Tes meilleures preuves : **l'historique des versions, tes brouillons, tes notes, ta capacité à expliquer ton texte à voix haute**.
+- Pour te protéger : écris dans un outil avec historique, ajoute ta touche personnelle, cite tes sources, dis quels outils tu utilises.
+- Évite les **humanisateurs** et ne triche **jamais** avec ton historique.
+
+## Nos conseils selon ton profil
+
+### Si tu es étudiant
+
+Écris tes devoirs dans Google Docs (ou Word sur OneDrive) dès la première ligne. Garde tes notes et tes sources. Lis le règlement de ton école sur l'IA : il dit ce qui est permis. Si tu as un doute, demande à ton professeur avant de rendre ton travail. Pour t'aider à étudier avec l'IA sans prendre de risque, lis nos [outils IA pour étudiants](/neuralscope/fr/articles/outils-ia-pour-etudiants/).
+
+### Si tu es rédacteur ou blogueur
+
+Garde une copie de chaque version de tes textes, avec les dates. Si un client ou une plateforme te signale à tort, réponds avec le même message calme que dans la Partie 2 et propose de montrer tes brouillons. Ajoute dans tes textes ce qu'une machine ne peut pas inventer : ton expérience, tes exemples, ton avis.
+
+### Si tu es freelance
+
+Avant de commencer une mission, demande au client s'il utilise un détecteur et ce qu'il accepte comme usage de l'IA. Écris-le dans le contrat ou dans un message. Livre ton travail avec l'historique des versions à portée de main. Un client rassuré se fâche beaucoup moins vite. Pour mieux choisir tes outils, lis aussi [comment choisir le bon outil IA](/neuralscope/fr/articles/comment-choisir-le-bon-outil-ia/) et nos [chatbots IA gratuits](/neuralscope/fr/articles/meilleurs-chatbots-ia-gratuits/).
+
+## Questions fréquentes
+
+### Un détecteur peut-il prouver que j'ai utilisé une IA ?
+
+Non. Son score est une probabilité. Il peut aider quelqu'un à se poser des questions, mais il ne devrait jamais être la seule preuve. Même les éditeurs de détecteurs le disent.
+
+### Est-ce que le même texte peut avoir un score différent d'un détecteur à l'autre ?
+
+Oui, c'est possible. Les détecteurs n'ont pas tous la même précision, et des analyses indépendantes montrent des résultats mitigés. C'est pour ça qu'il ne faut jamais se fier à un seul résultat.
+
+### Et si j'ai utilisé l'IA un tout petit peu ?
+
+Sois honnête. Vérifie ce que le règlement de ton école ou de ton client autorise, et dis clairement ce que tu as fait (par exemple : corriger les fautes). Garde ton texte d'origine. Une aide bien expliquée vaut toujours mieux qu'un mensonge découvert plus tard.
+
+### Faut-il utiliser un détecteur avant de rendre mon travail ?
+
+Tu peux, comme un second avis. Mais ne change pas ton texte pour « plaire » au détecteur. Un bon score ne prouve rien, et un mauvais score n'est pas une condamnation.
+
+### Je suis déjà accusé, par quoi je commence ?
+
+Reprends la Partie 2 : respire, demande l'accusation par écrit, rassemble tes preuves, envoie un message calme, puis demande un second avis.
+
+## Conclusion
+
+Un détecteur d'IA, c'est un outil qui devine. Parfois il devine bien. Parfois il se trompe, et c'est une personne honnête qui en paye le prix. Tu ne peux pas empêcher tous les faux positifs. Mais tu peux faire en sorte que ta vérité soit facile à montrer : un historique, des brouillons, des notes, et ta voix pour expliquer ce que tu as écrit.
+
+Retiens une chose : **tu n'as pas à prouver que tu n'es pas une machine avec un autre logiciel. Tu as à montrer comment tu as travaillé.**
+
+*Note de transparence : nous n'avons pas testé ces détecteurs nous-mêmes. Ce guide résume des sources publiques, listées ci-dessous, et ne remplace pas un conseil juridique ou le règlement de ton établissement. Il ne contient aucun lien d'affiliation.*
+
+## Sources et références
+
+- [Turnitin : page de l'éditeur sur son taux de faux positifs](https://turnitin.com/integrity-matters/integrity-matters-detail_14219)
+- [GPTZero : que faire si on t'accuse à tort](https://gptzero.me/news/falsely-accused-of-ai-cheating/)
+- [Texas A&M Writing Center : se protéger contre les accusations d'usage inapproprié de l'IA](https://writingcenter.tamu.edu/ai-support/protecting-against-accusations-of-inappropriate-ai-use)
+- [Originality.ai : texte humain signalé comme IA, que faire ensuite](https://help.originality.ai/en/article/human-written-content-flagged-as-ai-what-to-do-next-fa4sd3/)
+- [Masai School : que faire après un faux positif (reprend le calcul de Vanderbilt)](https://www.masaischool.com/blog/ai-detector-false-positive-what-to-do/)
+- [EdSource, 10 décembre 2026 : témoignage d'un étudiant accusé à tort](https://edsource.org/2026/i-was-wrongfully-accused-of-using-ai-to-write-an-essay-and-my-grade-dropped-a-letter/771989)
+- [QuillBot : pourquoi les détecteurs signalent des textes humains](https://quillbot.com/blog/ai-writing-tools/why-ai-detectors-flag-human-writing/)
+- [Tom's Guide : test d'outils « humanisateurs »](https://www.tomsguide.com/au/ai/i-tested-popular-ai-humanizers-and-they-made-my-writing-much-worse)
+- [NBC News : les étudiants face aux détecteurs et aux humanisateurs](https://nbcnews.com/tech/internet/college-students-ai-cheating-detectors-humanizers-rcna253878)
