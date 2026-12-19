@@ -17,8 +17,8 @@ const clientId = 'ca-pub-XXXXXXXXXXXXXXXX';
 const isLive = !clientId.includes('XXXXXXXXXXXXXXXX');
 ---
 
-<div class="ad-slot" data-ad-format={format}>
-  {isLive ? (
+{isLive && (
+  <div class="ad-slot" data-ad-format={format}>
     <ins
       class="adsbygoogle"
       style="display:block"
@@ -26,14 +26,8 @@ const isLive = !clientId.includes('XXXXXXXXXXXXXXXX');
       data-ad-slot={slot}
       data-ad-format={format}
       data-full-width-responsive="true"></ins>
-  ) : (
-    <div class="ad-placeholder" aria-label={lang === 'fr' ? 'Espace publicitaire' : 'Advertising space'}>
-      <span class="ad-label">{lang === 'fr' ? 'PUBLICITÉ' : 'ADVERTISEMENT'}</span>
-      <span class="ad-info">{lang === 'fr' ? 'Espace réservé' : 'Reserved space'}</span>
-    </div>
-  )}
-</div>
-
+  </div>
+)}
 <style>
   .ad-slot {
     margin: 2.5rem 0;
