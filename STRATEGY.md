@@ -62,7 +62,8 @@ Cinq catégories, validées stratégiquement :
 |---|---|---|
 | AdSense | 100k × 6,7 $ / 1000 | **670 $** |
 | Affiliation | 100k × 3 % × 40 $ × 20 % / 12 | **200 $** |
-| Sponsorisé | 3 × 500 $ | **1 500 $** |
+| Sponsorisé | 3 × 500 $ | **1 500 $** 
+|
 | Partenariat | 1 × 1 000 $ | **1 000 $** |
 | **Total base** | | **3 370 $** |
 
