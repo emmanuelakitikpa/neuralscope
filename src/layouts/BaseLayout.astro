@@ -68,6 +68,11 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
     <link rel="alternate" type="application/rss+xml" title="NeuralScope EN" href={`${base}/en/rss.xml`} />
     <link rel="alternate" type="application/rss+xml" title="NeuralScope FR" href={`${base}/fr/rss.xml`} />
   
+  <!-- Animation du logo : une seule fois par visite -->
+  <script is:inline>
+    try { if (!sessionStorage.getItem("ns_logo_anim")) { document.documentElement.classList.add("logo-anim"); sessionStorage.setItem("ns_logo_anim", "1"); } } catch (e) {}
+  </script>
+
   <!-- Google Analytics 4 (Chargé uniquement avec consentement RGPD) -->
   <script is:inline>
     (function() {
@@ -109,7 +114,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" translate="no" href={pageUrl(lang)}><img src={`${base}/logo.png`} alt="" width="32" height="32" style="vertical-align:middle;margin-right:8px;border-radius:6px" />Neural<span>Scope</span></a>
+        <a class="logo" translate="no" href={pageUrl(lang)}><img class="logo-mark" src={`${base}/logo.png`} alt="" width="32" height="32" /><span class="logo-reveal"><span class="logo-text">Neural<span class="accent">Scope</span></span></span></a>
         <nav class="nav" aria-label="Main">
           {navKeys.map((k) => <a href={pageUrl(lang, k)}>{t.nav[k]}</a>)}
         </nav>
@@ -130,7 +135,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <a class="logo" translate="no" href={pageUrl(lang)}><img src={`${base}/logo.png`} alt="" width="32" height="32" style="vertical-align:middle;margin-right:8px;border-radius:6px" />Neural<span>Scope</span></a>
+          <a class="logo" translate="no" href={pageUrl(lang)}><img src={`${base}/logo.png`} alt="" width="32" height="32" style="vertical-align:middle;margin-right:8px;border-radius:6px" />Neural<span class="accent">Scope</span></a>
           <p class="muted">{t.footer.about}</p>
         </div>
         <div>
@@ -176,7 +181,14 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
   .site-header { background: var(--navy); color: var(--white); position: sticky; top: 0; z-index: 10; }
   .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 0; flex-wrap: wrap; }
   .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: -0.02em; }
-  .logo span { color: var(--blue); }
+  .logo .accent { color: var(--blue); }
+  .site-header .logo { display: inline-flex; align-items: center; }
+  .logo-mark { position: relative; z-index: 1; flex: none; border-radius: 6px; }
+  .logo-reveal { display: inline-block; overflow: hidden; }
+  .logo-text { display: inline-block; padding-left: 8px; }
+  .logo-anim .logo-text { animation: logo-out 1s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both; }
+  @keyframes logo-out { from { transform: translateX(-105%); } to { transform: translateX(0); } }
+  @media (prefers-reduced-motion: reduce) { .logo-anim .logo-text { animation: none; } }
   .nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
   .nav a { opacity: 0.85; }
   .nav a:hover { opacity: 1; color: var(--blue); }
