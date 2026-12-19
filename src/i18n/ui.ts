@@ -6,7 +6,6 @@ export const navKeys = [
   'ai-tools',
   'ai-automation',
   'ai-content-creation',
-  'ai-for-business',
   'ai-guides-news',
 ] as const;
 
