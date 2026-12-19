@@ -48,7 +48,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'Contact and feedback',
           paragraphs: [
-            'We welcome corrections, suggestions, questions and relevant partnership proposals. You can contact the project through the public GitHub repository and its issue tracker.',
+            'We welcome corrections, suggestions, questions and relevant partnership proposals. You can contact us by email at akitikpaemmanuel2@gmail.com.',
           ],
         },
       ],
@@ -72,7 +72,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'How to reach us',
           paragraphs: [
-            'Until a dedicated contact email or contact form is published, you can send a message through the NeuralScope public GitHub repository. Please do not include passwords, payment details or other sensitive personal information.',
+            'You can reach us by email at akitikpaemmanuel2@gmail.com. Please do not include passwords, payment details or other sensitive personal information.',
           ],
         },
       ],
@@ -281,7 +281,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'Contact et retours',
           paragraphs: [
-            'Nous accueillons les corrections, suggestions, questions et propositions de partenariat pertinentes. Vous pouvez contacter le projet via le dépôt public GitHub et son système de suivi des problèmes.',
+            'Nous accueillons les corrections, suggestions, questions et propositions de partenariat pertinentes. Vous pouvez nous contacter par e-mail à akitikpaemmanuel2@gmail.com.',
           ],
         },
       ],
@@ -305,7 +305,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'Nous contacter',
           paragraphs: [
-            'En attendant la mise en place d’une adresse e-mail ou d’un formulaire de contact dédié, vous pouvez envoyer un message via le dépôt public GitHub de NeuralScope. N’y communiquez pas de mots de passe, de coordonnées bancaires ni d’autres informations personnelles sensibles.',
+            'Vous pouvez nous écrire par e-mail à akitikpaemmanuel2@gmail.com. N’y communiquez pas de mots de passe, de coordonnées bancaires ni d’autres informations personnelles sensibles.',
           ],
         },
       ],
