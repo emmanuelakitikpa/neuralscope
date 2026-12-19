@@ -114,7 +114,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" translate="no" href={pageUrl(lang)}><img class="logo-mark" src={`${base}/logo.png`} alt="" width="32" height="32" /><span class="logo-reveal"><span class="logo-slide"><span class="logo-text">Neural<span class="accent">Scope</span></span></span></span></a>
+        <a class="logo" translate="no" href={pageUrl(lang)}><img class="logo-mark" src={`${base}/logo-mark.png`} alt="" width="32" height="32" /><span class="logo-reveal"><span class="logo-slide"><span class="logo-text">Neural<span class="accent">Scope</span></span></span></span></a>
         <nav class="nav" aria-label="Main">
           {navKeys.map((k) => <a href={pageUrl(lang, k)}>{t.nav[k]}</a>)}
         </nav>
@@ -135,7 +135,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <a class="logo" translate="no" href={pageUrl(lang)}><img src={`${base}/logo.png`} alt="" width="32" height="32" style="vertical-align:middle;margin-right:8px;border-radius:6px" />Neural<span class="accent">Scope</span></a>
+          <a class="logo" translate="no" href={pageUrl(lang)}><img src={`${base}/logo-mark.png`} alt="" width="32" height="32" style="vertical-align:middle;margin-right:8px;border-radius:6px" />Neural<span class="accent">Scope</span></a>
           <p class="muted">{t.footer.about}</p>
         </div>
         <div>
