@@ -31,6 +31,7 @@ Liste prioritaire pour l'agent rédacteur. Prends toujours le premier sujet au s
 | 23 | fait | Business & Automation | ai-tools-small-business (EN) / outils-ia-petites-entreprises (FR) | AI tools for small businesses: what to start with on a tiny budget | ai for small business, cheap ai tools, ai customer service | IA pour petite entreprise, outils IA pas chers, service client IA |
 | 24 | fait | Chatbots & Assistants | grok-review (EN) / avis-grok (FR) | Grok Review: is Elon Musk's AI worth using? | grok review, grok vs chatgpt, grok pricing | avis grok, grok vs chatgpt, prix grok |
 | 25 | à faire | Chatbots & Assistants | ai-subscriptions-worth-it | Is it worth paying for AI? A cost guide for 2026 | is chatgpt plus worth it, ai subscription cost, cheapest ai plan | abonnement IA vaut-il le coup, prix ChatGPT Plus, IA pas chère |
+| 26 | fait | Guides | detecteur-ia-faux-positif (FR) / ai-detector-false-positive (EN) | AI detector flagged your writing? What to do | ai detector false positive, falsely accused of ai, turnitin false positive | detecteur ia faux positif, accuse a tort d'utiliser l'ia, turnitin faux positif |
 
 ## Règles pour l'agent
 
