@@ -78,7 +78,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
       ],
     },
     privacy: {
-      updated: 'November 27, 2026',
+      updated: 'December 19, 2026',
       intro: 'This Privacy Policy explains what information may be processed when you visit NeuralScope and how that information is handled.',
       sections: [
         {
@@ -90,22 +90,22 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'Information we collect',
           paragraphs: [
-            'NeuralScope does not currently offer user accounts, newsletter subscriptions, payment processing or a contact form. We do not intentionally ask visitors to submit personal information through the website.',
+            'NeuralScope does not offer user accounts, payment processing or a contact form. If you subscribe to our newsletter, you give us your email address through a sign-up form provided by Brevo, our email service provider. We use it only to send the newsletter, and you can unsubscribe at any time using the link in each email. Brevo processes this data on our behalf under its own privacy policy. If you write to us by email, we use your address only to reply. We do not otherwise ask visitors to submit personal information through the website.',
             'Our hosting provider, GitHub Pages, may process technical information such as IP addresses, browser details and server logs when delivering website pages. Such processing is governed by the provider policies and infrastructure.',
           ],
         },
         {
           heading: 'Cookies and similar technologies',
           paragraphs: [
-            'The current version of NeuralScope does not intentionally use advertising cookies, analytics cookies or third-party tracking tools. Technical services involved in delivering the website may operate according to their own technical requirements and policies.',
-            'If we introduce analytics, advertising or other technologies that use cookies or similar identifiers, this policy will be updated to explain their purpose and relevant choices.',
+            'NeuralScope uses Google Analytics 4 to understand how many people visit the site and which pages they read. Google Analytics is loaded only after you click Accept on the cookie banner, and IP anonymization is enabled. If you click Refuse, it is not loaded. Analytics may set cookies or similar identifiers and collects technical data such as pages viewed, approximate location, device and browser type. Google processes this data under its own privacy policy. We store your cookie choice in your browser so that the banner does not appear again.',
+            'You can change your choice at any time by clearing the data stored by this site in your browser settings. We do not use advertising cookies at this time. If we introduce advertising or other technologies that use cookies or similar identifiers, this policy will be updated to explain their purpose and your choices.',
           ],
         },
         {
           heading: 'Advertising and affiliate links',
           paragraphs: [
             'NeuralScope may apply to participate in Google AdSense in the future. If advertising is introduced, advertising partners may use cookies or similar technologies to serve or measure advertisements, subject to applicable rules and user choices.',
-            'We may also publish affiliate links in the future. If a reader makes a qualifying purchase through such a link, NeuralScope may receive a commission at no additional cost to the reader. Relevant disclosures will appear alongside applicable content.',
+            'Some articles contain affiliate links to tools and services. If a reader makes a qualifying purchase through such a link, NeuralScope may receive a commission at no additional cost to the reader. Affiliate partners may set their own cookies when you click their links, under their own privacy policies. We aim to disclose affiliate links on the pages where they appear.',
           ],
         },
         {
@@ -117,7 +117,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'Data retention and security',
           paragraphs: [
-            'We do not maintain a visitor account database or a mailing list at this time. Technical logs, if processed by the hosting provider, are subject to that provider’s retention and security practices.',
+            'We keep newsletter subscriber email addresses in Brevo until you unsubscribe or ask us to delete them. We do not maintain visitor accounts. Technical logs, if processed by the hosting provider, are subject to that provider\'s retention and security practices.',
             'No website or online transmission can be guaranteed to be completely secure. Avoid sending confidential information through public channels.',
           ],
         },
@@ -311,7 +311,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
       ],
     },
     privacy: {
-      updated: '27 novembre 2026',
+      updated: '19 décembre 2026',
       intro: 'Cette politique de confidentialité explique quelles informations peuvent être traitées lors de votre visite sur NeuralScope et comment elles sont gérées.',
       sections: [
         {
@@ -323,22 +323,22 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'Informations collectées',
           paragraphs: [
-            'La version actuelle de NeuralScope ne propose pas de comptes utilisateurs, d’abonnement à une newsletter, de paiement ni de formulaire de contact. Nous ne demandons pas volontairement aux visiteurs de transmettre des informations personnelles via le site.',
+            'NeuralScope ne propose pas de comptes utilisateurs, de paiements ni de formulaire de contact. Si vous vous abonnez à notre newsletter, vous nous communiquez votre adresse e-mail via un formulaire fourni par Brevo, notre prestataire d’envoi d’e-mails. Nous l’utilisons uniquement pour envoyer la newsletter, et vous pouvez vous désabonner à tout moment grâce au lien présent dans chaque e-mail. Brevo traite ces données pour notre compte, conformément à sa propre politique de confidentialité. Si vous nous écrivez par e-mail, nous utilisons votre adresse uniquement pour vous répondre. Nous ne demandons pas d’autres informations personnelles aux visiteurs.',
             'Notre hébergeur, GitHub Pages, peut traiter des informations techniques telles que les adresses IP, les caractéristiques du navigateur et les journaux de serveur lors de la diffusion des pages. Ce traitement relève des politiques et de l’infrastructure du fournisseur.',
           ],
         },
         {
           heading: 'Cookies et technologies similaires',
           paragraphs: [
-            'La version actuelle de NeuralScope n’utilise pas volontairement de cookies publicitaires, de cookies analytiques ni d’outils de suivi tiers. Les services techniques nécessaires à la diffusion du site peuvent fonctionner selon leurs propres exigences et politiques.',
-            'Si nous ajoutons des outils d’analyse, de publicité ou d’autres technologies utilisant des cookies ou identifiants similaires, cette politique sera mise à jour pour expliquer leur finalité et les choix disponibles.',
+            'NeuralScope utilise Google Analytics 4 pour comprendre combien de personnes visitent le site et quelles pages elles lisent. Google Analytics n’est chargé qu’après votre clic sur Accepter dans le bandeau de cookies, et l’anonymisation de l’adresse IP est activée. Si vous cliquez sur Refuser, il n’est pas chargé. Il peut déposer des cookies ou des identifiants similaires et collecte des données techniques comme les pages consultées, la localisation approximative, le type d’appareil et de navigateur. Google traite ces données selon sa propre politique de confidentialité. Nous conservons votre choix dans votre navigateur afin que le bandeau ne réapparaisse pas.',
+            'Vous pouvez modifier votre choix à tout moment en supprimant les données enregistrées par ce site dans les paramètres de votre navigateur. Nous n’utilisons pas de cookies publicitaires pour le moment. Si nous ajoutons de la publicité ou d’autres technologies utilisant des cookies ou des identifiants similaires, cette politique sera mise à jour pour en expliquer la finalité et vos choix.',
           ],
         },
         {
           heading: 'Publicité et liens affiliés',
           paragraphs: [
             'NeuralScope pourra à l’avenir demander à participer au programme Google AdSense. Si des publicités sont mises en place, les partenaires publicitaires pourront utiliser des cookies ou technologies similaires pour diffuser ou mesurer les annonces, conformément aux règles applicables et aux choix des utilisateurs.',
-            'Nous pourrons également publier des liens affiliés. Si un lecteur réalise un achat éligible via un tel lien, NeuralScope pourra percevoir une commission sans coût supplémentaire pour le lecteur. Les contenus concernés feront l’objet d’une mention appropriée.',
+            'Certains articles contiennent des liens affiliés vers des outils et services. Si un lecteur réalise un achat éligible via l’un de ces liens, NeuralScope peut percevoir une commission, sans frais supplémentaires pour le lecteur. Les partenaires affiliés peuvent déposer leurs propres cookies lorsque vous cliquez sur leurs liens, selon leurs propres politiques de confidentialité. Nous nous efforçons d’indiquer la présence de liens affiliés sur les pages concernées.',
           ],
         },
         {
@@ -350,7 +350,7 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
         {
           heading: 'Conservation et sécurité',
           paragraphs: [
-            'Nous ne gérons actuellement aucune base de comptes visiteurs ni liste de diffusion. Les journaux techniques éventuellement traités par l’hébergeur sont soumis à ses propres pratiques de conservation et de sécurité.',
+            'Nous conservons les adresses e-mail des abonnés à la newsletter dans Brevo jusqu’à votre désabonnement ou jusqu’à votre demande de suppression. Nous ne gérons aucun compte visiteur. Les journaux techniques, s’ils sont traités par l’hébergeur, relèvent de ses pratiques de conservation et de sécurité.',
             'Aucun site ni aucune transmission en ligne ne peut être garanti comme totalement sécurisé. Évitez de transmettre des informations confidentielles par des canaux publics.',
           ],
         },
