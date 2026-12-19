@@ -114,7 +114,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" translate="no" href={pageUrl(lang)}><img class="logo-mark" src={`${base}/logo.png`} alt="" width="32" height="32" /><span class="logo-reveal"><span class="logo-text">Neural<span class="accent">Scope</span></span></span></a>
+        <a class="logo" translate="no" href={pageUrl(lang)}><img class="logo-mark" src={`${base}/logo.png`} alt="" width="32" height="32" /><span class="logo-reveal"><span class="logo-slide"><span class="logo-text">Neural<span class="accent">Scope</span></span></span></span></a>
         <nav class="nav" aria-label="Main">
           {navKeys.map((k) => <a href={pageUrl(lang, k)}>{t.nav[k]}</a>)}
         </nav>
@@ -185,10 +185,17 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
   .site-header .logo { display: inline-flex; align-items: center; }
   .logo-mark { position: relative; z-index: 1; flex: none; border-radius: 6px; }
   .logo-reveal { display: inline-block; overflow: hidden; }
+  .logo-slide { display: inline-block; }
   .logo-text { display: inline-block; padding-left: 8px; }
-  .logo-anim .logo-text { animation: logo-out 1s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both; }
+  .logo-anim .logo-text { animation: logo-out 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both; }
   @keyframes logo-out { from { transform: translateX(-105%); } to { transform: translateX(0); } }
-  @media (prefers-reduced-motion: reduce) { .logo-anim .logo-text { animation: none; } }
+  @keyframes logo-replay {
+    0% { transform: translateX(0); animation-timing-function: cubic-bezier(0.5, 0, 0.75, 0); }
+    35% { transform: translateX(-105%); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+    100% { transform: translateX(0); }
+  }
+  @media (hover: hover) { .logo:hover .logo-slide { animation: logo-replay 2.2s both; } }
+  @media (prefers-reduced-motion: reduce) { .logo-anim .logo-text, .logo:hover .logo-slide { animation: none; } }
   .nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
   .nav a { opacity: 0.85; }
   .nav a:hover { opacity: 1; color: var(--blue); }
