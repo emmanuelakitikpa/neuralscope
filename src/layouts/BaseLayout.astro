@@ -195,7 +195,10 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
     100% { transform: translateX(0); }
   }
   .logo:hover .logo-slide { animation: logo-replay 2.2s both; }
-  @media (prefers-reduced-motion: reduce) { .logo-anim .logo-text, .logo:hover .logo-slide { animation: none; } }
+  @keyframes logo-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  .logo-anim .logo-mark { animation: logo-spin 1.8s cubic-bezier(0.45, 0, 0.2, 1) 0.3s both; }
+  .logo:hover .logo-mark { animation: logo-spin 2.2s cubic-bezier(0.45, 0, 0.2, 1) both; }
+  @media (prefers-reduced-motion: reduce) { .logo-anim .logo-text, .logo-anim .logo-mark, .logo:hover .logo-slide, .logo:hover .logo-mark { animation: none; } }
   .nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
   .nav a { opacity: 0.85; }
   .nav a:hover { opacity: 1; color: var(--blue); }
