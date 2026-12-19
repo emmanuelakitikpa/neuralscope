@@ -194,7 +194,7 @@ const ogImageUrl = ogImage && /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(ogImage) ? 
     35% { transform: translateX(-105%); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
     100% { transform: translateX(0); }
   }
-  @media (hover: hover) { .logo:hover .logo-slide { animation: logo-replay 2.2s both; } }
+  .logo:hover .logo-slide { animation: logo-replay 2.2s both; }
   @media (prefers-reduced-motion: reduce) { .logo-anim .logo-text, .logo:hover .logo-slide { animation: none; } }
   .nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
   .nav a { opacity: 0.85; }
