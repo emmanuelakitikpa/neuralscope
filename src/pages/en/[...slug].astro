@@ -24,7 +24,7 @@ if (isCategory) {
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<BaseLayout lang="en" title={text.title} description={text.text} pageKey={pageKey}>
+<BaseLayout lang="en" title={text.title} description={text.text} pageKey={pageKey} noindex={isCategory && articles.length === 0}>
   <article class="container page">
     <h1>{text.title}</h1>
     

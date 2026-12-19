@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { getAbsoluteLocaleUrl } from 'astro:i18n';
-import { pages, languages, type Lang } from '../i18n/ui';
+import { pages, languages, categorySlugs, type Lang } from '../i18n/ui';
 
 const keys: (string | undefined)[] = [undefined, ...pages.map((p) => p.key)];
 const slug = (lang: Lang, key?: string) => (key ? pages.find((p) => p.key === key)![lang] : '');
@@ -16,9 +16,14 @@ interface SitemapEntry {
 export const GET: APIRoute = async () => {
   const entries: SitemapEntry[] = [];
 
+  const allArticles = await getCollection('articles', ({ data }) => !data.draft);
+  const usedCategories = new Set(allArticles.map((a) => a.data.category));
+
   // ---- Pages fixes (EN/FR) ----
   for (const lang of languages) {
     for (const key of keys) {
+      // Une categorie sans article n'est pas indexee : on ne la met pas dans le sitemap
+      if (key && key in categorySlugs && !usedCategories.has(key)) continue;
       const alternates = languages.map((l) => ({ lang: l, href: loc(l, key) }));
       alternates.push({ lang: 'x-default', href: loc('en', key) });
       entries.push({ loc: loc(lang, key), alternates });
