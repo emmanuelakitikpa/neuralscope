@@ -14,26 +14,34 @@ type Language = 'en' | 'fr';
 export const legalContent: Record<Language, Record<string, LegalPage>> = {
   en: {
     about: {
-      updated: 'November 27, 2026',
+      updated: 'December 22, 2026',
       intro: 'NeuralScope is an independent editorial website dedicated to helping people understand, evaluate and use artificial intelligence tools.',
       sections: [
         {
           heading: 'Our mission',
           paragraphs: [
             'Artificial intelligence tools are evolving quickly. Choosing the right solution can be difficult when features, pricing and limitations are constantly changing.',
-            'Our mission is to make those choices easier through clear explanations, practical tutorials, independent reviews and useful comparisons.',
+            'Our mission is to make those choices easier through clear explanations, practical tutorials, reviews and useful comparisons.',
           ],
         },
         {
           heading: 'What we publish',
           paragraphs: [
             'We cover AI chatbots and assistants, image and video tools, writing and content solutions, business and automation platforms, and productivity tools.',
-            'Our editorial formats include hands-on reviews, comparisons, tutorials, explainers and practical guides.',
+            'Our editorial formats include reviews, comparisons, tutorials, explainers and practical guides.',
+          ],
+        },
+        {
+          heading: 'Who writes NeuralScope',
+          paragraphs: [
+            'NeuralScope was founded and is edited by Emmanuel Akitikpa. You can read more on the “About the Author” page.',
           ],
         },
         {
           heading: 'Our approach',
           paragraphs: [
+            'We compare tools using their official pages and pricing, and test them ourselves when we can. When a tool has not been tested, the article says so. We use AI assistants to help research and draft articles, and each one is reviewed before publication.',
+            'Some links are affiliate links: we may earn a commission if you sign up through them, at no extra cost to you.',
             'We aim to provide useful, original and well-researched information. We distinguish verified information from opinion, explain relevant limitations and update content when important information changes.',
             'Our coverage is independent. A tool being featured does not mean that NeuralScope endorses it or guarantees its performance.',
           ],
@@ -247,26 +255,34 @@ export const legalContent: Record<Language, Record<string, LegalPage>> = {
   },
   fr: {
     about: {
-      updated: '27 novembre 2026',
+      updated: '22 décembre 2026',
       intro: 'NeuralScope est un média éditorial indépendant consacré aux outils d’intelligence artificielle. Notre objectif est d’aider chacun à comprendre ces outils, à les évaluer et à les utiliser de manière éclairée.',
       sections: [
         {
           heading: 'Notre mission',
           paragraphs: [
             'Les outils d’intelligence artificielle évoluent rapidement. Il peut être difficile de choisir une solution lorsque les fonctionnalités, les tarifs et les limites changent constamment.',
-            'Notre mission est de faciliter ces choix grâce à des explications claires, des tutoriels pratiques, des tests indépendants et des comparatifs utiles.',
+            'Notre mission est de faciliter ces choix grâce à des explications claires, des tutoriels pratiques, des analyses d’outils et des comparatifs utiles.',
           ],
         },
         {
           heading: 'Nos contenus',
           paragraphs: [
             'Nous couvrons les chatbots et assistants IA, les outils d’image et de vidéo, la rédaction et la création de contenu, le business et l’automatisation, ainsi que la productivité.',
-            'Nos formats comprennent des tests pratiques, des comparatifs, des tutoriels, des explications et des guides.',
+            'Nos formats comprennent des analyses d’outils, des comparatifs, des tutoriels, des explications et des guides.',
+          ],
+        },
+        {
+          heading: 'Qui écrit sur NeuralScope',
+          paragraphs: [
+            'NeuralScope a été fondé et est édité par Emmanuel Akitikpa. Pour en savoir plus, consultez la page « À propos de l’auteur ».',
           ],
         },
         {
           heading: 'Notre approche',
           paragraphs: [
+            'Nous comparons les outils à partir de leurs pages officielles et de leurs tarifs, et nous les testons nous-mêmes quand nous le pouvons. Quand un outil n’a pas été testé, l’article le précise. Nous utilisons des assistants IA pour aider à rechercher et rédiger les articles, et chacun est relu avant publication.',
+            'Certains liens sont affiliés : nous pouvons toucher une commission si vous vous inscrivez par leur intermédiaire, sans coût supplémentaire pour vous.',
             'Nous cherchons à proposer des informations utiles, originales et documentées. Nous distinguons les informations vérifiées des opinions, expliquons les limites pertinentes et actualisons les contenus lorsque des changements importants surviennent.',
             'Notre couverture éditoriale est indépendante. La présentation d’un outil ne signifie pas que NeuralScope le cautionne ou garantit ses performances.',
           ],
